@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Monster Codex — MH3rd Compendium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="appHeader" data-page="monster"></div>
+
+  <main class="page-shell">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Monster <span>Codex</span></h1>
+        <p class="page-subtitle" data-i18n="monster.subtitle">ฐานข้อมูลมอนสเตอร์ 60 ชนิด พร้อมตาราง Carve, Break, Capture และ Shiny Drop Rate (Low / High Rank)</p>
+      </div>
+    </div>
+
+    <div class="codex-toolbar">
+      <div class="type-pills" id="monsterCategoryPills" role="group" aria-label="Monster Category">
+        <button type="button" class="pill-btn active" data-category="" data-i18n="common.all">ทั้งหมด</button>
+        <button type="button" class="pill-btn" data-category="Large">Large Monsters</button>
+        <button type="button" class="pill-btn" data-category="Small">Small Monsters</button>
+      </div>
+      <span id="monsterCountLabel" style="color:var(--color-text-muted);font-size:0.9rem;"></span>
+    </div>
+
+    <section class="filter-bar" aria-label="Monster Search">
+      <div class="search-field">
+        <span id="monsterSearchIconSlot"></span>
+        <input type="text" id="monsterSearchInput" aria-label="Search Monsters" data-i18n-placeholder="monster.searchPh" placeholder="ค้นหาชื่อมอนสเตอร์ หรือชื่อไอเทมที่ดรอป (เช่น Rathalos Plate)...">
+      </div>
+      <button type="button" id="monsterResetBtn" class="btn btn-ghost" data-i18n="common.clearFilters">ล้างตัวกรอง</button>
+    </section>
+
+    <div class="weapon-split">
+      <div id="monsterGridContainer">
+        <div class="status-banner">Loading...</div>
+      </div>
+
+      <aside class="summary-panel" id="monsterDetailPanel" aria-live="polite">
+        <div class="summary-header">
+          <h2 data-i18n="monster.detailTitle">รายละเอียดมอนสเตอร์</h2>
+        </div>
+        <p class="empty-slot-hint" data-i18n="monster.detailEmpty">คลิกเลือกมอนสเตอร์ทางซ้ายเพื่อดูตาราง Carve, Capture, Break และ Shiny Drop Rate</p>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api/httpClient.js"></script>
+  <script src="js/api/monsterApi.js"></script>
+  <script src="js/utils/dom.js"></script>
+  <script src="js/i18n/translations.js"></script>
+  <script src="js/components/icons.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/pages/monsterPage.js"></script>
+</body>
+</html>

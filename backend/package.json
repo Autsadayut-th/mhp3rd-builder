@@ -1,0 +1,14 @@
+{
+  "name": "mh3rd-backend",
+  "version": "1.0.0",
+  "description": "Node.js native REST API and static server for Monster Hunter 3rd PSP",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "convert-data": "node src/utils/csvToJson.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["monster-hunter", "mh3rd", "nodejs"],
+  "license": "MIT"
+}

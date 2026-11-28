@@ -1,0 +1,7034 @@
+[
+  {
+    "id": 1,
+    "name": "SteadfastJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 5,
+        "name": "Stun",
+        "points": 1
+      },
+      {
+        "id": 3,
+        "name": "Paralysis",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 299,
+          "name": "Jaggi Hide",
+          "count": 3,
+          "iconPath": "assets/icons/items/hide_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "name": "VigilanceJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 5,
+        "name": "Stun",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 304,
+          "name": "Grt Jaggi Claw+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_purple.png"
+        },
+        {
+          "id": 323,
+          "name": "Regal Crest",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_cyan.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 301,
+          "name": "Grt Jaggi Hide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "name": "ParalysisJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 3,
+        "name": "Paralysis",
+        "points": 1
+      },
+      {
+        "id": 5,
+        "name": "Stun",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 284,
+          "name": "Glossy Hide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "name": "ParalysisJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 3,
+        "name": "Paralysis",
+        "points": 3
+      },
+      {
+        "id": 2,
+        "name": "Poison",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 339,
+          "name": "Rangurotora Cpc",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_red.png"
+        },
+        {
+          "id": 268,
+          "name": "Pale Extract",
+          "count": 2,
+          "iconPath": "assets/icons/items/drink_white.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 256,
+          "name": "Paralysis Sac",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Pep Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 4,
+        "name": "Sleep",
+        "points": 1
+      },
+      {
+        "id": 6,
+        "name": "Mud/Snow",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 317,
+          "name": "Baggi Scale+",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Pep Jewel",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 4,
+        "name": "Sleep",
+        "points": 3
+      },
+      {
+        "id": 6,
+        "name": "Mud/Snow",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 322,
+          "name": "Grt Baggi Claw+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_cyan.png"
+        },
+        {
+          "id": 272,
+          "name": "Kelbi Horn",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_blue.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 258,
+          "name": "Sleep Sac",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Antidote Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 2,
+        "name": "Poison",
+        "points": 1
+      },
+      {
+        "id": 5,
+        "name": "Stun",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 308,
+          "name": "Froggi Scale+",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Antidote Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 2,
+        "name": "Poison",
+        "points": 3
+      },
+      {
+        "id": 5,
+        "name": "Stun",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 312,
+          "name": "Grt Frggi Hide+",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_orange.png"
+        },
+        {
+          "id": 252,
+          "name": "EldrDragonBlood",
+          "count": 2,
+          "iconPath": "assets/icons/items/drink_red.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 254,
+          "name": "Poison Sac",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "name": "FortitudeJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 87,
+        "name": "Fortitude",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 172,
+          "name": "Power Seed",
+          "count": 2,
+          "iconPath": "assets/icons/items/seed_red.png"
+        },
+        {
+          "id": 33,
+          "name": "Catalyst",
+          "count": 2,
+          "iconPath": "assets/icons/items/sac_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Alarm Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 37,
+        "name": "Anti-Theft",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 157,
+          "name": "Sap Plant",
+          "count": 3,
+          "iconPath": "assets/icons/items/herb_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Teflon Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 6,
+        "name": "Mud/Snow",
+        "points": 1
+      },
+      {
+        "id": 4,
+        "name": "Sleep",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 275,
+          "name": "Anteka Antlers",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "name": "LubricantJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 6,
+        "name": "Mud/Snow",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 341,
+          "name": "Rangurtora Clw+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_red.png"
+        },
+        {
+          "id": 221,
+          "name": "Pelagicite Ore",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "name": "RetrovirlJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 77,
+        "name": "Antiseptic",
+        "points": 1
+      },
+      {
+        "id": 7,
+        "name": "Sense",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 353,
+          "name": "Piezo Crystal",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "name": "AntiviralJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 77,
+        "name": "Antiseptic",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 356,
+          "name": "Juvenile Sponge",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_yellow.png"
+        },
+        {
+          "id": 218,
+          "name": "Iron Ore",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Anchor Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 64,
+        "name": "Quake Res",
+        "points": 1
+      },
+      {
+        "id": 4,
+        "name": "Sleep",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 376,
+          "name": "Barroth Tail",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Tectonic Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 64,
+        "name": "Quake Res",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 389,
+          "name": "Hapurbokka Clw+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_brown.png"
+        },
+        {
+          "id": 208,
+          "name": "Thunderbug",
+          "count": 2,
+          "iconPath": "assets/icons/items/bug_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Cooling Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 45,
+        "name": "Heat Res",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 232,
+          "name": "Firecell Stone",
+          "count": 3,
+          "iconPath": "assets/icons/items/ore_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Warming Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 46,
+        "name": "Cold Res",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 315,
+          "name": "Regal Snout",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Earplug Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 36,
+        "name": "HearProtct",
+        "points": 1
+      },
+      {
+        "id": 35,
+        "name": "Protection",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 407,
+          "name": "Rathian Carapce",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_green.png"
+        },
+        {
+          "id": 331,
+          "name": "Urukusu Pelt+",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_white.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 501,
+          "name": "Tigrex Shell",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Earplug Jwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 36,
+        "name": "HearProtct",
+        "points": 4
+      },
+      {
+        "id": 35,
+        "name": "Protection",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 512,
+          "name": "Blk Tigrex Claw",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_gray.png"
+        },
+        {
+          "id": 395,
+          "name": "Uncanny Hide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "name": "WindpressJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 47,
+        "name": "WindPress",
+        "points": 1
+      },
+      {
+        "id": 51,
+        "name": "Fate",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 436,
+          "name": "Jinouga Horn+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_teal.png"
+        },
+        {
+          "id": 224,
+          "name": "Lightcrystal",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "name": "WindpressJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 47,
+        "name": "WindPress",
+        "points": 3
+      },
+      {
+        "id": 51,
+        "name": "Fate",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 473,
+          "name": "SandBariothTail",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_orange.png"
+        },
+        {
+          "id": 227,
+          "name": "Fire Stone",
+          "count": 3,
+          "iconPath": "assets/icons/items/ore_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Attack Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 33,
+        "name": "Attack",
+        "points": 1
+      },
+      {
+        "id": 34,
+        "name": "Defense",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 296,
+          "name": "Bulldrome Tusk",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_white.png"
+        },
+        {
+          "id": 171,
+          "name": "Paintberry",
+          "count": 1,
+          "iconPath": null
+        }
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Attack Jewel",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 33,
+        "name": "Attack",
+        "points": 3
+      },
+      {
+        "id": 34,
+        "name": "Defense",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 426,
+          "name": "Slvr RthlosTail",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_white.png"
+        },
+        {
+          "id": 18,
+          "name": "Demondrug",
+          "count": 1,
+          "iconPath": "assets/icons/items/drink_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Attack Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 33,
+        "name": "Attack",
+        "points": 5
+      },
+      {
+        "id": 34,
+        "name": "Defense",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 464,
+          "name": "Barioth Claw",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_white.png"
+        },
+        {
+          "id": 19,
+          "name": "Mega Demondrug",
+          "count": 2,
+          "iconPath": "assets/icons/items/drink_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Expert Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 13,
+        "name": "Expert",
+        "points": 1
+      },
+      {
+        "id": 44,
+        "name": "Dragon Res",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 282,
+          "name": "Quality Fin",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_orange.png"
+        },
+        {
+          "id": 217,
+          "name": "Stone",
+          "count": 1,
+          "iconPath": "assets/icons/items/ore_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Expert Jewel",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 13,
+        "name": "Expert",
+        "points": 3
+      },
+      {
+        "id": 44,
+        "name": "Dragon Res",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 449,
+          "name": "Narga TailSpike",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_gray.png"
+        },
+        {
+          "id": 320,
+          "name": "Grt Baggi Hide+",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_cyan.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 359,
+          "name": "RoyalLudrothScl",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Expert Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 13,
+        "name": "Expert",
+        "points": 5
+      },
+      {
+        "id": 44,
+        "name": "Dragon Res",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 570,
+          "name": "Akantor Fang",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_gray.png"
+        },
+        {
+          "id": 384,
+          "name": "Hapurubokka Shl",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_brown.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "name": "SpcialAtkJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "pink",
+    "iconPath": "assets/icons/items/jewel_pink.png",
+    "skills": [
+      {
+        "id": 28,
+        "name": "Status",
+        "points": 1
+      },
+      {
+        "id": 29,
+        "name": "Elemental",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 286,
+          "name": "Bnahabra Carpce",
+          "count": 3,
+          "iconPath": "assets/icons/items/nshell_yellow.png"
+        },
+        {
+          "id": 287,
+          "name": "Bnahabra Wing",
+          "count": 2,
+          "iconPath": "assets/icons/items/webbing_yellow.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 285,
+          "name": "Bnahabra Shell",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_yellow.png"
+        },
+        {
+          "id": 281,
+          "name": "Large Fin",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "name": "SpcialAtkJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "pink",
+    "iconPath": "assets/icons/items/jewel_pink.png",
+    "skills": [
+      {
+        "id": 28,
+        "name": "Status",
+        "points": 3
+      },
+      {
+        "id": 29,
+        "name": "Elemental",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 397,
+          "name": "Gigginox Claw",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_red.png"
+        },
+        {
+          "id": 269,
+          "name": "Monster Fluid",
+          "count": 2,
+          "iconPath": "assets/icons/items/drink_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Element Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "pink",
+    "iconPath": "assets/icons/items/jewel_pink.png",
+    "skills": [
+      {
+        "id": 29,
+        "name": "Elemental",
+        "points": 1
+      },
+      {
+        "id": 28,
+        "name": "Status",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 579,
+          "name": "Ukanlos Jewel",
+          "count": 2,
+          "iconPath": "assets/icons/items/ball_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Element Jwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "pink",
+    "iconPath": "assets/icons/items/jewel_pink.png",
+    "skills": [
+      {
+        "id": 29,
+        "name": "Elemental",
+        "points": 4
+      },
+      {
+        "id": 28,
+        "name": "Status",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 581,
+          "name": "Alatreon Plate",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_purple.png"
+        },
+        {
+          "id": 440,
+          "name": "Static Carapace",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_teal.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Fire Atk Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 88,
+        "name": "Fire Atk",
+        "points": 1
+      },
+      {
+        "id": 89,
+        "name": "Water Atk",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 403,
+          "name": "ThndrGiggnoxClw",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Fire Atk Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 88,
+        "name": "Fire Atk",
+        "points": 3
+      },
+      {
+        "id": 89,
+        "name": "Water Atk",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 260,
+          "name": "Flame Sac",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_red.png"
+        },
+        {
+          "id": 338,
+          "name": "Rangurotora Shl",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "name": "WaterAtk Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 89,
+        "name": "Water Atk",
+        "points": 1
+      },
+      {
+        "id": 90,
+        "name": "Thundr Atk",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 362,
+          "name": "RoyalLudrthClw+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "name": "WaterAtk Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 89,
+        "name": "Water Atk",
+        "points": 3
+      },
+      {
+        "id": 90,
+        "name": "Thundr Atk",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 391,
+          "name": "Brilliant Fluid",
+          "count": 1,
+          "iconPath": "assets/icons/items/drink_cyan.png"
+        },
+        {
+          "id": 366,
+          "name": "SpongyPurplHide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "name": "ThndrAtk Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 90,
+        "name": "Thundr Atk",
+        "points": 1
+      },
+      {
+        "id": 91,
+        "name": "Ice Attack",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 396,
+          "name": "Uncanny Hide+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_white.png"
+        },
+        {
+          "id": 207,
+          "name": "Flashbug",
+          "count": 2,
+          "iconPath": "assets/icons/items/bug_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "name": "ThndrAtk Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 90,
+        "name": "Thundr Atk",
+        "points": 3
+      },
+      {
+        "id": 91,
+        "name": "Ice Attack",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 263,
+          "name": "Hydro Sac",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_cyan.png"
+        },
+        {
+          "id": 350,
+          "name": "Flintstone",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Ice Atk Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 91,
+        "name": "Ice Attack",
+        "points": 1
+      },
+      {
+        "id": 88,
+        "name": "Fire Atk",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 318,
+          "name": "Baggi Hide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Ice Atk Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 91,
+        "name": "Ice Attack",
+        "points": 3
+      },
+      {
+        "id": 88,
+        "name": "Fire Atk",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 382,
+          "name": "IceBarrothTail",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_cyan.png"
+        },
+        {
+          "id": 334,
+          "name": "Urukusu Belly",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 41,
+    "name": "DragnAtk Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 92,
+        "name": "Dragon Atk",
+        "points": 1
+      },
+      {
+        "id": 28,
+        "name": "Status",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 550,
+          "name": "Jhen Mohran Cpc",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "name": "DragnAtk Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 92,
+        "name": "Dragon Atk",
+        "points": 3
+      },
+      {
+        "id": 28,
+        "name": "Status",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 246,
+          "name": "Stout Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_white.png"
+        },
+        {
+          "id": 418,
+          "name": "Rathalos Shell",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "name": "DeblitateJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 95,
+        "name": "Debilitate",
+        "points": 1
+      },
+      {
+        "id": 8,
+        "name": "Health",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 419,
+          "name": "Rathalos Carpce",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_red.png"
+        },
+        {
+          "id": 408,
+          "name": "Rathian Webbing",
+          "count": 1,
+          "iconPath": "assets/icons/items/webbing_green.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 416,
+          "name": "Rathalos Scale",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "name": "DeblitateJwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 95,
+        "name": "Debilitate",
+        "points": 4
+      },
+      {
+        "id": 8,
+        "name": "Health",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 569,
+          "name": "Akantor Claw",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_gray.png"
+        },
+        {
+          "id": 422,
+          "name": "Rathalos Plate",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Slam Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 96,
+        "name": "Slam",
+        "points": 1
+      },
+      {
+        "id": 13,
+        "name": "Expert",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 491,
+          "name": "Mossy Carapace+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_green.png"
+        },
+        {
+          "id": 487,
+          "name": "SteelUrgnShield",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_blue.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 490,
+          "name": "Mossy Carapace",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Slam Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 96,
+        "name": "Slam",
+        "points": 4
+      },
+      {
+        "id": 13,
+        "name": "Expert",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 575,
+          "name": "Ukanlos Tail",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_white.png"
+        },
+        {
+          "id": 411,
+          "name": "Rathian Plate",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Ammo Box Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 60,
+        "name": "Loading",
+        "points": 1
+      },
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 552,
+          "name": "Jhen Mhran Scl+",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_blue.png"
+        },
+        {
+          "id": 503,
+          "name": "Tigrex Tail",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_yellow.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 561,
+          "name": "Deviljho Claw",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_moss.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Ammo Box Jwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 60,
+        "name": "Loading",
+        "points": 4
+      },
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 553,
+          "name": "Jhen Mohran Arm",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_blue.png"
+        },
+        {
+          "id": 250,
+          "name": "BrdWyvern Stone",
+          "count": 1,
+          "iconPath": "assets/icons/items/ball_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "name": "FastChargJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 71,
+        "name": "FastCharge",
+        "points": 1
+      },
+      {
+        "id": 68,
+        "name": "Constitutn",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 387,
+          "name": "Haprbokka Hide+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_brown.png"
+        },
+        {
+          "id": 370,
+          "name": "Barroth Carapce",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_orange.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 499,
+          "name": "Tigrex Scale",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "name": "FastChargJwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 71,
+        "name": "FastCharge",
+        "points": 4
+      },
+      {
+        "id": 68,
+        "name": "Constitutn",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 549,
+          "name": "Jhen Mohran Shl",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_blue.png"
+        },
+        {
+          "id": 469,
+          "name": "Amber Fang+",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Unlock Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 85,
+        "name": "Awaken",
+        "points": 1
+      },
+      {
+        "id": 7,
+        "name": "Sense",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 434,
+          "name": "Jinouga Pelt+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_white.png"
+        },
+        {
+          "id": 465,
+          "name": "Barioth Claw+",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_white.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 435,
+          "name": "Jinouga Horn",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_teal.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Unlock Jewel",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 85,
+        "name": "Awaken",
+        "points": 3
+      },
+      {
+        "id": 7,
+        "name": "Sense",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 589,
+          "name": "Amatsu Patagium",
+          "count": 1,
+          "iconPath": "assets/icons/items/webbing_white.png"
+        },
+        {
+          "id": 456,
+          "name": "Green Narga Scl",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 53,
+    "name": "KO Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 97,
+        "name": "KO",
+        "points": 1
+      },
+      {
+        "id": 71,
+        "name": "FastCharge",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 240,
+          "name": "Lg Monster Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        },
+        {
+          "id": 277,
+          "name": "Rhenoplos Crpce",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "name": "KO Jewel",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 97,
+        "name": "KO",
+        "points": 3
+      },
+      {
+        "id": 71,
+        "name": "FastCharge",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 515,
+          "name": "Diablos Carapce",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_brown.png"
+        },
+        {
+          "id": 215,
+          "name": "Bell Cricket",
+          "count": 2,
+          "iconPath": "assets/icons/items/bug_pink.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 245,
+          "name": "Giant Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 55,
+    "name": "FatigeAtkJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 98,
+        "name": "FatigueAtk",
+        "points": 1
+      },
+      {
+        "id": 59,
+        "name": "Stamina",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 372,
+          "name": "Barroth Thracic",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_orange.png"
+        },
+        {
+          "id": 238,
+          "name": "Sm Monster Bone",
+          "count": 1,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 56,
+    "name": "FatigeAtkJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 98,
+        "name": "FatigueAtk",
+        "points": 3
+      },
+      {
+        "id": 59,
+        "name": "Stamina",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 448,
+          "name": "Nargacuga Tail",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_gray.png"
+        },
+        {
+          "id": 609,
+          "name": "Drink Ticket",
+          "count": 1,
+          "iconPath": "assets/icons/items/ticket_green.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 373,
+          "name": "Barroth Claw",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 57,
+    "name": "PotentialJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 57,
+        "name": "Potential",
+        "points": 1
+      },
+      {
+        "id": 35,
+        "name": "Protection",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 489,
+          "name": "Doboru Carapace",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 58,
+    "name": "PotentialJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 57,
+        "name": "Potential",
+        "points": 3
+      },
+      {
+        "id": 35,
+        "name": "Protection",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 378,
+          "name": "Ice Barroth Shl",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_cyan.png"
+        },
+        {
+          "id": 332,
+          "name": "Urukusu Ear",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "name": "AdversityJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 74,
+        "name": "Adversity",
+        "points": 1
+      },
+      {
+        "id": 53,
+        "name": "Rec Level",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 619,
+          "name": "Secret LS Book",
+          "count": 1,
+          "iconPath": "assets/icons/items/book_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 60,
+    "name": "AdversityJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 74,
+        "name": "Adversity",
+        "points": 3
+      },
+      {
+        "id": 53,
+        "name": "Rec Level",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 642,
+          "name": "BlkCrystalTckt",
+          "count": 1,
+          "iconPath": "assets/icons/items/ticket_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 61,
+    "name": "BombrdierJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 30,
+        "name": "BombStrUp",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 349,
+          "name": "Splendid Beak",
+          "count": 1,
+          "iconPath": "assets/icons/items/bone_lime.png"
+        },
+        {
+          "id": 300,
+          "name": "Brd Wyvern Fang",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Fife Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "pink",
+    "iconPath": "assets/icons/items/jewel_pink.png",
+    "skills": [
+      {
+        "id": 83,
+        "name": "Horn",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 347,
+          "name": "Vibrant Down",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_lime.png"
+        },
+        {
+          "id": 144,
+          "name": "Garbage",
+          "count": 1,
+          "iconPath": "assets/icons/items/garbage_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Howitzer Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 84,
+        "name": "Gunnery",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 222,
+          "name": "Bealite Ore",
+          "count": 1,
+          "iconPath": "assets/icons/items/ore_cyan.png"
+        },
+        {
+          "id": 79,
+          "name": "Lg Barrel-Bomb+",
+          "count": 2,
+          "iconPath": "assets/icons/items/bomb_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Defense Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 34,
+        "name": "Defense",
+        "points": 1
+      },
+      {
+        "id": 33,
+        "name": "Attack",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 325,
+          "name": "Aoashira Pelt+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_blue.png"
+        },
+        {
+          "id": 172,
+          "name": "Power Seed",
+          "count": 2,
+          "iconPath": "assets/icons/items/seed_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Defense Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 34,
+        "name": "Defense",
+        "points": 3
+      },
+      {
+        "id": 33,
+        "name": "Attack",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 477,
+          "name": "Uragaan Scale+",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_yellow.png"
+        },
+        {
+          "id": 21,
+          "name": "Armorskin",
+          "count": 2,
+          "iconPath": "assets/icons/items/drink_orange.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 328,
+          "name": "Aoashira Arm",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_blue.png"
+        },
+        {
+          "id": 22,
+          "name": "Mega Armorskin",
+          "count": 2,
+          "iconPath": "assets/icons/items/drink_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Blight Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 73,
+        "name": "Blight Res",
+        "points": 1
+      },
+      {
+        "id": 8,
+        "name": "Health",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 580,
+          "name": "Alatreon Shell",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Blight Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 73,
+        "name": "Blight Res",
+        "points": 4
+      },
+      {
+        "id": 8,
+        "name": "Health",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 585,
+          "name": "Alatreon Horn",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Inferno Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 40,
+        "name": "Fire Res",
+        "points": 1
+      },
+      {
+        "id": 41,
+        "name": "Water Res",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 152,
+          "name": "Antidote Herb",
+          "count": 5,
+          "iconPath": "assets/icons/items/herb_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Crimson Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 40,
+        "name": "Fire Res",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 259,
+          "name": "Coma Sac",
+          "count": 2,
+          "iconPath": "assets/icons/items/sac_blue.png"
+        },
+        {
+          "id": 239,
+          "name": "Med Mnster Bone",
+          "count": 3,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Stream Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 41,
+        "name": "Water Res",
+        "points": 1
+      },
+      {
+        "id": 42,
+        "name": "ThunderRes",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 185,
+          "name": "High Qualty Ash",
+          "count": 5,
+          "iconPath": "assets/icons/items/sac_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Torrent Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 41,
+        "name": "Water Res",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 261,
+          "name": "Inferno Sac",
+          "count": 2,
+          "iconPath": "assets/icons/items/sac_red.png"
+        },
+        {
+          "id": 239,
+          "name": "Med Mnster Bone",
+          "count": 3,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Thunder Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 42,
+        "name": "ThunderRes",
+        "points": 1
+      },
+      {
+        "id": 43,
+        "name": "Ice Res",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 207,
+          "name": "Flashbug",
+          "count": 3,
+          "iconPath": "assets/icons/items/bug_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "name": "LightningJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 42,
+        "name": "ThunderRes",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 439,
+          "name": "Jinouga Tail",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_teal.png"
+        },
+        {
+          "id": 239,
+          "name": "Med Mnster Bone",
+          "count": 1,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Freeze Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 43,
+        "name": "Ice Res",
+        "points": 1
+      },
+      {
+        "id": 40,
+        "name": "Fire Res",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 232,
+          "name": "Firecell Stone",
+          "count": 5,
+          "iconPath": "assets/icons/items/ore_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Glacier Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 43,
+        "name": "Ice Res",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 335,
+          "name": "Urksu Hrd Belly",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_white.png"
+        },
+        {
+          "id": 239,
+          "name": "Med Mnster Bone",
+          "count": 3,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Slayer Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 44,
+        "name": "Dragon Res",
+        "points": 1
+      },
+      {
+        "id": 2,
+        "name": "Poison",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 174,
+          "name": "Cure Seed",
+          "count": 2,
+          "iconPath": "assets/icons/items/seed_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 77,
+    "name": "ExtnctionJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 44,
+        "name": "Dragon Res",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 246,
+          "name": "Stout Bone",
+          "count": 1,
+          "iconPath": "assets/icons/items/bone_white.png"
+        },
+        {
+          "id": 241,
+          "name": "Monster Bone+",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Protectn Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 35,
+        "name": "Protection",
+        "points": 1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 405,
+          "name": "Rathian Scale+",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "name": "DvnePrtctJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 300,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 35,
+        "name": "Protection",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 413,
+          "name": "Gld Rathian Scl",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_yellow.png"
+        },
+        {
+          "id": 607,
+          "name": "Pawprint Stamp",
+          "count": 1,
+          "iconPath": "assets/icons/items/ticket_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Health Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 8,
+        "name": "Health",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 293,
+          "name": "Bullfango Head",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 81,
+    "name": "FeelGood Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 9,
+        "name": "Rec Speed",
+        "points": 1
+      },
+      {
+        "id": 62,
+        "name": "Eating",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 298,
+          "name": "Jaggi Scale+",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 82,
+    "name": "FeelGood Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 9,
+        "name": "Rec Speed",
+        "points": 3
+      },
+      {
+        "id": 62,
+        "name": "Eating",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 392,
+          "name": "Chromatic Fluid",
+          "count": 1,
+          "iconPath": "assets/icons/items/drink_cyan.png"
+        },
+        {
+          "id": 267,
+          "name": "Power Extract",
+          "count": 2,
+          "iconPath": "assets/icons/items/drink_yellow.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 319,
+          "name": "Grt Baggi Hide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Cure Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 53,
+        "name": "Rec Level",
+        "points": 1
+      },
+      {
+        "id": 9,
+        "name": "Rec Speed",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 342,
+          "name": "Rangrtora Belly",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_red.png"
+        },
+        {
+          "id": 271,
+          "name": "Gagua Feather",
+          "count": 2,
+          "iconPath": "assets/icons/items/webbing_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Cure Jewel",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 53,
+        "name": "Rec Level",
+        "points": 3
+      },
+      {
+        "id": 9,
+        "name": "Rec Speed",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 343,
+          "name": "Qurupeco Scale",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_lime.png"
+        },
+        {
+          "id": 30,
+          "name": "Ancient Potion",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Evade Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 56,
+        "name": "Evasion",
+        "points": 1
+      },
+      {
+        "id": 8,
+        "name": "Health",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 333,
+          "name": "Urukusu Lng Ear",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_white.png"
+        },
+        {
+          "id": 209,
+          "name": "Carpenterbug",
+          "count": 2,
+          "iconPath": "assets/icons/items/bug_gray.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 450,
+          "name": "Nargacuga Wing",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Evade Jewel",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 56,
+        "name": "Evasion",
+        "points": 3
+      },
+      {
+        "id": 8,
+        "name": "Health",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 470,
+          "name": "SandBariothShl",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_orange.png"
+        },
+        {
+          "id": 330,
+          "name": "Urukusu Pelt",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Jump Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 65,
+        "name": "Evade Dist",
+        "points": 1
+      },
+      {
+        "id": 8,
+        "name": "Health",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 445,
+          "name": "Narga Scale+",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_gray.png"
+        },
+        {
+          "id": 286,
+          "name": "Bnahabra Carpce",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_yellow.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 460,
+          "name": "Barioth Shell",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Jump Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 65,
+        "name": "Evade Dist",
+        "points": 4
+      },
+      {
+        "id": 8,
+        "name": "Health",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 457,
+          "name": "Grn Narga Pelt",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_green.png"
+        },
+        {
+          "id": 345,
+          "name": "Qurupeco Feathr",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_lime.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Sheathe Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 99,
+        "name": "Sheathe",
+        "points": 1
+      },
+      {
+        "id": 14,
+        "name": "Sharpener",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 197,
+          "name": "Cutlassfish",
+          "count": 1,
+          "iconPath": "assets/icons/items/fish_cyan.png"
+        },
+        {
+          "id": 289,
+          "name": "Altaroth Jaw",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_lime.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 297,
+          "name": "Jaggi Scale",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_purple.png"
+        },
+        {
+          "id": 608,
+          "name": "Yukumo Ticket",
+          "count": 1,
+          "iconPath": "assets/icons/items/ticket_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Sheathe Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 99,
+        "name": "Sheathe",
+        "points": 3
+      },
+      {
+        "id": 14,
+        "name": "Sharpener",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 514,
+          "name": "Diablos Shell",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_brown.png"
+        },
+        {
+          "id": 290,
+          "name": "Altarth Abdomen",
+          "count": 2,
+          "iconPath": "assets/icons/items/sac_lime.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 91,
+    "name": "TrapMastrJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 67,
+        "name": "SpeedSetup",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 283,
+          "name": "Sharp Fang",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_orange.png"
+        },
+        {
+          "id": 73,
+          "name": "Shock Trap",
+          "count": 1,
+          "iconPath": "assets/icons/items/trap_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 92,
+    "name": "FastEaterJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 62,
+        "name": "Eating",
+        "points": 1
+      },
+      {
+        "id": 53,
+        "name": "Rec Level",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 385,
+          "name": "Hapurubokka Cpc",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_brown.png"
+        },
+        {
+          "id": 327,
+          "name": "Aoashira Carpce",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_blue.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 386,
+          "name": "Hapurbokka Hide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_brown.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 93,
+    "name": "FastEaterJwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 62,
+        "name": "Eating",
+        "points": 4
+      },
+      {
+        "id": 53,
+        "name": "Rec Level",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 559,
+          "name": "Deviljho Hide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_moss.png"
+        },
+        {
+          "id": 506,
+          "name": "Tigrex Fang",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Marathon Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 59,
+        "name": "Stamina",
+        "points": 1
+      },
+      {
+        "id": 31,
+        "name": "Hunger",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 360,
+          "name": "RoyalLudrthScl+",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_yellow.png"
+        },
+        {
+          "id": 17,
+          "name": "Mega Juice",
+          "count": 2,
+          "iconPath": "assets/icons/items/drink_yellow.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 365,
+          "name": "RoyalLudrthTail",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Marathon Jwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 59,
+        "name": "Stamina",
+        "points": 4
+      },
+      {
+        "id": 31,
+        "name": "Hunger",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 455,
+          "name": "Narga Brain Stm",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_red.png"
+        },
+        {
+          "id": 357,
+          "name": "Spongy Hide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Constutn Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 68,
+        "name": "Constitutn",
+        "points": 1
+      },
+      {
+        "id": 59,
+        "name": "Stamina",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 314,
+          "name": "Grt Frggi Arm+",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_orange.png"
+        },
+        {
+          "id": 306,
+          "name": "Grt Jaggi Head",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_purple.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 462,
+          "name": "Barioth Pelt",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Constutn Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 68,
+        "name": "Constitutn",
+        "points": 3
+      },
+      {
+        "id": 59,
+        "name": "Stamina",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 536,
+          "name": "Agnaktor Fin",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_red.png"
+        },
+        {
+          "id": 311,
+          "name": "Grt Froggi Hide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 98,
+    "name": "WillRecovJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 100,
+        "name": "Will Recov",
+        "points": 1
+      },
+      {
+        "id": 56,
+        "name": "Evasion",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 443,
+          "name": "Jinouga Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/ball_teal.png"
+        },
+        {
+          "id": 238,
+          "name": "Sm Monster Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 276,
+          "name": "Rhenoplos Shell",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_gray.png"
+        },
+        {
+          "id": 609,
+          "name": "Drink Ticket",
+          "count": 1,
+          "iconPath": "assets/icons/items/ticket_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 99,
+    "name": "WillRecovJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 100,
+        "name": "Will Recov",
+        "points": 3
+      },
+      {
+        "id": 56,
+        "name": "Evasion",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 452,
+          "name": "Nargacuga Fang",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_gray.png"
+        },
+        {
+          "id": 241,
+          "name": "Monster Bone+",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 100,
+    "name": "PickyEatrJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 31,
+        "name": "Hunger",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 295,
+          "name": "Bulldrome Hide+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_white.png"
+        },
+        {
+          "id": 44,
+          "name": "Well-Done Steak",
+          "count": 1,
+          "iconPath": "assets/icons/items/meat_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Fatso Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 32,
+        "name": "Gluttony",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 244,
+          "name": "Bird Wyvrn Bone",
+          "count": 1,
+          "iconPath": "assets/icons/items/bone_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Fate Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 51,
+        "name": "Fate",
+        "points": 1
+      },
+      {
+        "id": 50,
+        "name": "Whim",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 249,
+          "name": "Wyvern Claw ",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_white.png"
+        },
+        {
+          "id": 602,
+          "name": "Steel Egg",
+          "count": 2,
+          "iconPath": "assets/icons/items/egg_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Fate Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 51,
+        "name": "Fate",
+        "points": 4
+      },
+      {
+        "id": 50,
+        "name": "Whim",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 414,
+          "name": "Gld Rathian Cpc",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_yellow.png"
+        },
+        {
+          "id": 603,
+          "name": "Silver Egg",
+          "count": 2,
+          "iconPath": "assets/icons/items/egg_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Rewards Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 69,
+        "name": "Rewards",
+        "points": 1
+      },
+      {
+        "id": 51,
+        "name": "Fate",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 604,
+          "name": "Golden Egg",
+          "count": 1,
+          "iconPath": "assets/icons/items/egg_yellow.png"
+        },
+        {
+          "id": 432,
+          "name": "Jinouga Carapce",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_teal.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Rewards Jwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 69,
+        "name": "Rewards",
+        "points": 4
+      },
+      {
+        "id": 51,
+        "name": "Fate",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 605,
+          "name": "Commendation",
+          "count": 2,
+          "iconPath": "assets/icons/items/ticket_orange.png"
+        },
+        {
+          "id": 441,
+          "name": "LightningCarpce",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_teal.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 106,
+    "name": "HidecuttrJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 63,
+        "name": "Carving",
+        "points": 1
+      },
+      {
+        "id": 51,
+        "name": "Fate",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 558,
+          "name": "Deviljho Scale",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_moss.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 107,
+    "name": "HideCuttrJwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 63,
+        "name": "Carving",
+        "points": 4
+      },
+      {
+        "id": 51,
+        "name": "Fate",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 588,
+          "name": "Amatsu Shell",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_white.png"
+        },
+        {
+          "id": 556,
+          "name": "Jhen Mhrn Fang+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 108,
+    "name": "BackpckngJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 39,
+        "name": "Backpackng",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 266,
+          "name": "Glacial Sac",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 109,
+    "name": "GatherngJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 48,
+        "name": "Gathering",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 181,
+          "name": "Green seed",
+          "count": 2,
+          "iconPath": "assets/icons/items/seed_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 110,
+    "name": "GrabnDashJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "green",
+    "iconPath": "assets/icons/items/jewel_green.png",
+    "skills": [
+      {
+        "id": 49,
+        "name": "HiSpdGathr",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 181,
+          "name": "Green seed",
+          "count": 1,
+          "iconPath": "assets/icons/items/seed_green.png"
+        },
+        {
+          "id": 237,
+          "name": "Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 111,
+    "name": "GoodLuck Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "pink",
+    "iconPath": "assets/icons/items/jewel_pink.png",
+    "skills": [
+      {
+        "id": 50,
+        "name": "Whim",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 217,
+          "name": "Stone",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 112,
+    "name": "FriendshpJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "pink",
+    "iconPath": "assets/icons/items/jewel_pink.png",
+    "skills": [
+      {
+        "id": 38,
+        "name": "Wide Area",
+        "points": 1
+      },
+      {
+        "id": 7,
+        "name": "Sense",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 344,
+          "name": "Qurupeco Scale+",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_lime.png"
+        }
+      ],
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 610,
+          "name": "HotSpringTicket",
+          "count": 1,
+          "iconPath": "assets/icons/items/ticket_cyan.png"
+        },
+        {
+          "id": 193,
+          "name": "Bomb Arrowana",
+          "count": 2,
+          "iconPath": "assets/icons/items/fish_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 113,
+    "name": "FriendshpJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "pink",
+    "iconPath": "assets/icons/items/jewel_pink.png",
+    "skills": [
+      {
+        "id": 38,
+        "name": "Wide Area",
+        "points": 3
+      },
+      {
+        "id": 7,
+        "name": "Sense",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 351,
+          "name": "Red Qurpeco Scl",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_red.png"
+        },
+        {
+          "id": 32,
+          "name": "Lifepowder",
+          "count": 2,
+          "iconPath": "assets/icons/items/sac_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Psychic Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 52,
+        "name": "Psychic",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 346,
+          "name": "Qurupeco Wing",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_lime.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 115,
+    "name": "ProfessorJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 54,
+        "name": "Combo Rate",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 1,
+          "name": "Book of Combos 1",
+          "count": 1,
+          "iconPath": "assets/icons/items/book_gray.png"
+        },
+        {
+          "id": 270,
+          "name": "Monster Broth",
+          "count": 1,
+          "iconPath": "assets/icons/items/drink_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Armory Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 55,
+        "name": "Shot Mix",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 193,
+          "name": "Bomb Arrowana",
+          "count": 1,
+          "iconPath": "assets/icons/items/fish_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 117,
+    "name": "StayngPwrJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "blue",
+    "iconPath": "assets/icons/items/jewel_blue.png",
+    "skills": [
+      {
+        "id": 58,
+        "name": "LastingPwr",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 280,
+          "name": "Zuwaropsu Hide+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Perceptn Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 70,
+        "name": "Perception",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 278,
+          "name": "Rhnplos Skl Shl",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_gray.png"
+        },
+        {
+          "id": 142,
+          "name": "Bountiful Bait",
+          "count": 1,
+          "iconPath": "assets/icons/items/bait_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 119,
+    "name": "DungmastrJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 76,
+        "name": "Dungmaster",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 64,
+          "name": "Dung Bomb",
+          "count": 2,
+          "iconPath": "assets/icons/items/dung_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Huntsman Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 86,
+        "name": "Huntsman",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 186,
+          "name": "Knife Mackerel",
+          "count": 1,
+          "iconPath": "assets/icons/items/fish_yellow.png"
+        },
+        {
+          "id": 39,
+          "name": "Raw Meat",
+          "count": 2,
+          "iconPath": "assets/icons/items/meat_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Ninja Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 7,
+        "name": "Sense",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 274,
+          "name": "High Qualty Plt",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Artisan Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 11,
+        "name": "Artisan",
+        "points": 1
+      },
+      {
+        "id": 10,
+        "name": "Sharpness",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 554,
+          "name": "Jhen Mhran Arm+",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_blue.png"
+        },
+        {
+          "id": 533,
+          "name": "Agnaktor Hide+",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_red.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 560,
+          "name": "Deviljho Fang",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_moss.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Artisan Jwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 11,
+        "name": "Artisan",
+        "points": 4
+      },
+      {
+        "id": 10,
+        "name": "Sharpness",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 590,
+          "name": "Amatsu Horn",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_white.png"
+        },
+        {
+          "id": 564,
+          "name": "Deviljho Drool",
+          "count": 1,
+          "iconPath": "assets/icons/items/drink_moss.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Fencing Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 12,
+        "name": "Fencing",
+        "points": 1
+      },
+      {
+        "id": 11,
+        "name": "Artisan",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 251,
+          "name": "Wyvern Stone",
+          "count": 1,
+          "iconPath": "assets/icons/items/ball_cyan.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 424,
+          "name": "Slvr Rthlos Scl",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_white.png"
+        },
+        {
+          "id": 546,
+          "name": "IceAgnktorSnout",
+          "count": 1,
+          "iconPath": "assets/icons/items/bone_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Fencing Jwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 12,
+        "name": "Fencing",
+        "points": 4
+      },
+      {
+        "id": 11,
+        "name": "Artisan",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 572,
+          "name": "Akantor Jewel",
+          "count": 2,
+          "iconPath": "assets/icons/items/ball_red.png"
+        },
+        {
+          "id": 508,
+          "name": "Tigrex Skl Shl",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Razor Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 10,
+        "name": "Sharpness",
+        "points": 1
+      },
+      {
+        "id": 11,
+        "name": "Artisan",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 535,
+          "name": "Agnaktor Claw+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_red.png"
+        },
+        {
+          "id": 430,
+          "name": "FireWyvernFluid",
+          "count": 1,
+          "iconPath": "assets/icons/items/drink_yellow.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 410,
+          "name": "Rathian Spike+",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Razor Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 10,
+        "name": "Sharpness",
+        "points": 4
+      },
+      {
+        "id": 11,
+        "name": "Artisan",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 536,
+          "name": "Agnaktor Fin",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_red.png"
+        },
+        {
+          "id": 398,
+          "name": "Gigginox Claw+",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 128,
+    "name": "CritDraw Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 66,
+        "name": "Crit Draw",
+        "points": 1
+      },
+      {
+        "id": 13,
+        "name": "Expert",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 519,
+          "name": "Blos Fang",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_brown.png"
+        },
+        {
+          "id": 513,
+          "name": "Blk Tigrex Fang",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_gray.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 478,
+          "name": "Uragaan Shell",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 129,
+    "name": "CritDraw Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 66,
+        "name": "Crit Draw",
+        "points": 3
+      },
+      {
+        "id": 13,
+        "name": "Expert",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 516,
+          "name": "Diablos Spine",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_brown.png"
+        },
+        {
+          "id": 377,
+          "name": "Fertile Mud",
+          "count": 1,
+          "iconPath": "assets/icons/items/dung_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 130,
+    "name": "PunshDrw Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 72,
+        "name": "PunishDraw",
+        "points": 1
+      },
+      {
+        "id": 10,
+        "name": "Sharpness",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 480,
+          "name": "Uragaan Jaw",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_yellow.png"
+        },
+        {
+          "id": 240,
+          "name": "Lg Monster Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 476,
+          "name": "Uragaan Scale",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 131,
+    "name": "PunshDrw Jwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 72,
+        "name": "PunishDraw",
+        "points": 4
+      },
+      {
+        "id": 10,
+        "name": "Sharpness",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 525,
+          "name": "Blk Blos Spine",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_gray.png"
+        },
+        {
+          "id": 460,
+          "name": "Barioth Shell",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 132,
+    "name": "IronWall Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 15,
+        "name": "Guard",
+        "points": 1
+      },
+      {
+        "id": 68,
+        "name": "Constitutn",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 368,
+          "name": "PurpRylLdrthClw",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 133,
+    "name": "IronWall Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 15,
+        "name": "Guard",
+        "points": 3
+      },
+      {
+        "id": 68,
+        "name": "Constitutn",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 537,
+          "name": "Agnaktor Fin+",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_red.png"
+        },
+        {
+          "id": 529,
+          "name": "Agnaktor Scale",
+          "count": 3,
+          "iconPath": "assets/icons/items/scale_red.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 544,
+          "name": "Ice Agnktor Clw",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 134,
+    "name": "HardWall Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 16,
+        "name": "Guard Up",
+        "points": 1
+      },
+      {
+        "id": 59,
+        "name": "Stamina",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 226,
+          "name": "Magma Shard",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 135,
+    "name": "HardWall Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 16,
+        "name": "Guard Up",
+        "points": 3
+      },
+      {
+        "id": 59,
+        "name": "Stamina",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 541,
+          "name": "Igneous Thorax+",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_red.png"
+        },
+        {
+          "id": 231,
+          "name": "Gracium Ore",
+          "count": 3,
+          "iconPath": "assets/icons/items/ore_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Grinder Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 14,
+        "name": "Sharpener",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 302,
+          "name": "Grt Jaggi Hide+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_purple.png"
+        },
+        {
+          "id": 219,
+          "name": "Earth Crystal",
+          "count": 1,
+          "iconPath": "assets/icons/items/ore_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 137,
+    "name": "StrngShotJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 20,
+        "name": "NormalS Up",
+        "points": 1
+      },
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 240,
+          "name": "Lg Monster Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        },
+        {
+          "id": 189,
+          "name": "Pin Tuna",
+          "count": 5,
+          "iconPath": "assets/icons/items/fish_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 138,
+    "name": "StrngShotJwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 20,
+        "name": "NormalS Up",
+        "points": 4
+      },
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 530,
+          "name": "Agnaktor Shell",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_red.png"
+        },
+        {
+          "id": 241,
+          "name": "Monster Bone+",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Pierce Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 21,
+        "name": "PierceS Up",
+        "points": 1
+      },
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 479,
+          "name": "Uragaan Carapce",
+          "count": 1,
+          "iconPath": "assets/icons/items/nshell_yellow.png"
+        },
+        {
+          "id": 210,
+          "name": "Killer Beetle",
+          "count": 2,
+          "iconPath": "assets/icons/items/bug_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Pierce Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 21,
+        "name": "PierceS Up",
+        "points": 4
+      },
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 482,
+          "name": "Uragaan Marrow",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_yellow.png"
+        },
+        {
+          "id": 212,
+          "name": "Mega Thunderbug",
+          "count": 2,
+          "iconPath": "assets/icons/items/bug_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Pellet Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 22,
+        "name": "PelletS Up",
+        "points": 1
+      },
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 222,
+          "name": "Bealite Ore",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_cyan.png"
+        },
+        {
+          "id": 247,
+          "name": "Ancnt Drgn Bone",
+          "count": 5,
+          "iconPath": "assets/icons/items/bone_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Pellet Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 22,
+        "name": "PelletS Up",
+        "points": 4
+      },
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 486,
+          "name": "SteelUragaanJaw",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_blue.png"
+        },
+        {
+          "id": 230,
+          "name": "Union Ore",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_pink.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 143,
+    "name": "ShotBonusJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 23,
+        "name": "NormalSAdd",
+        "points": 1
+      },
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 238,
+          "name": "Sm Monster Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 144,
+    "name": "ShotBonusJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 23,
+        "name": "NormalSAdd",
+        "points": 3
+      },
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 240,
+          "name": "Lg Monster Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        },
+        {
+          "id": 196,
+          "name": "Ancient Fish",
+          "count": 2,
+          "iconPath": "assets/icons/items/fish_gray.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 340,
+          "name": "Rangurotora Clw",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_red.png"
+        },
+        {
+          "id": 245,
+          "name": "Giant Bone",
+          "count": 1,
+          "iconPath": "assets/icons/items/bone_white.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 145,
+    "name": "PrceBonusJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 24,
+        "name": "PierceSAdd",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 224,
+          "name": "Lightcrystal",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 146,
+    "name": "PlltBonusJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 25,
+        "name": "PelletSAdd",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 383,
+          "name": "Frozen Mucus",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_cyan.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 147,
+    "name": "BombBonusJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 26,
+        "name": "Crag S Add",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 417,
+          "name": "Rathalos Scale+",
+          "count": 2,
+          "iconPath": "assets/icons/items/scale_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 148,
+    "name": "ScttrBnusJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 27,
+        "name": "ClustS Add",
+        "points": 1
+      },
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 475,
+          "name": "Hard Pleura",
+          "count": 2,
+          "iconPath": "assets/icons/items/webbing_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 149,
+    "name": "CuttrBnusJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "orange",
+    "iconPath": "assets/icons/items/jewel_orange.png",
+    "skills": [
+      {
+        "id": 93,
+        "name": "CutterSAdd",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 329,
+          "name": "Aoashira Arm+",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 150,
+    "name": "RapidFireJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 75,
+        "name": "Rapid Fire",
+        "points": 1
+      },
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 505,
+          "name": "Tigrex Claw+",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_yellow.png"
+        },
+        {
+          "id": 463,
+          "name": "Barioth Pelt+",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_white.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 428,
+          "name": "FireWyvrnMarrow",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 151,
+    "name": "RapidFireJwl",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 75,
+        "name": "Rapid Fire",
+        "points": 4
+      },
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 576,
+          "name": "Ukanlos Claw",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_white.png"
+        },
+        {
+          "id": 421,
+          "name": "Rathalos Tail",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_red.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 152,
+    "name": "HighSpeedJwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": 1
+      },
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 220,
+          "name": "Machalite Ore",
+          "count": 3,
+          "iconPath": "assets/icons/items/ore_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 153,
+    "name": "HighSpeedJwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": 3
+      },
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 451,
+          "name": "Nargacuga Wing+",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_gray.png"
+        },
+        {
+          "id": 223,
+          "name": "Isisium Ore",
+          "count": 2,
+          "iconPath": "assets/icons/items/ore_white.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 402,
+          "name": "ThdrGiggnoxHide",
+          "count": 2,
+          "iconPath": "assets/icons/items/hide_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Recoil Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": 1
+      },
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 374,
+          "name": "Barroth Claw+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_orange.png"
+        },
+        {
+          "id": 362,
+          "name": "RoyalLudrthClw+",
+          "count": 1,
+          "iconPath": "assets/icons/items/claw_yellow.png"
+        }
+      ],
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 371,
+          "name": "Barroth Spine",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_orange.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Recoil Jewel",
+    "slots": 3,
+    "rarity": 6,
+    "price": 450,
+    "color": "gray",
+    "iconPath": "assets/icons/items/jewel_gray.png",
+    "skills": [
+      {
+        "id": 19,
+        "name": "Recoil",
+        "points": 4
+      },
+      {
+        "id": 18,
+        "name": "Reload Spd",
+        "points": -2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 813,
+          "name": "Battlefield Jwl",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_purple.png"
+        },
+        {
+          "id": 493,
+          "name": "Doboru Tail",
+          "count": 2,
+          "iconPath": "assets/icons/items/shell_green.png"
+        },
+        {
+          "id": 524,
+          "name": "Black Blos Shl",
+          "count": 2,
+          "iconPath": "assets/icons/items/nshell_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Sniper Jewel",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 61,
+        "name": "Precision",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 810,
+          "name": "Ancient Charm",
+          "count": 1,
+          "iconPath": "assets/icons/items/charm_red.png"
+        },
+        {
+          "id": 235,
+          "name": "Mystery Bone",
+          "count": 2,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Para Ct Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 79,
+        "name": "ParalyCAdd",
+        "points": 1
+      },
+      {
+        "id": 33,
+        "name": "Attack",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 255,
+          "name": "Toxin Sac",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_purple.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Para Ct Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 79,
+        "name": "ParalyCAdd",
+        "points": 3
+      },
+      {
+        "id": 33,
+        "name": "Attack",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 401,
+          "name": "Venom Gland",
+          "count": 1,
+          "iconPath": "assets/icons/items/shell_purple.png"
+        },
+        {
+          "id": 256,
+          "name": "Paralysis Sac",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Sleep Ct Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "cyan",
+    "iconPath": "assets/icons/items/jewel_cyan.png",
+    "skills": [
+      {
+        "id": 80,
+        "name": "SleepCAdd",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 257,
+          "name": "Torpor Sac",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_yellow.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 160,
+    "name": "PoisonCt Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "purple",
+    "iconPath": "assets/icons/items/jewel_purple.png",
+    "skills": [
+      {
+        "id": 78,
+        "name": "PoisonCAdd",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 253,
+          "name": "Screamer",
+          "count": 1,
+          "iconPath": "assets/icons/items/sac_gray.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Power Ct Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 81,
+        "name": "PowerCAdd",
+        "points": 1
+      },
+      {
+        "id": 13,
+        "name": "Expert",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 526,
+          "name": "MajesticBlkHorn",
+          "count": 2,
+          "iconPath": "assets/icons/items/claw_gray.png"
+        },
+        {
+          "id": 162,
+          "name": "Blue Mushroom",
+          "count": 5,
+          "iconPath": "assets/icons/items/mushroom_blue.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Power Ct Jwl",
+    "slots": 2,
+    "rarity": 5,
+    "price": 375,
+    "color": "red",
+    "iconPath": "assets/icons/items/jewel_red.png",
+    "skills": [
+      {
+        "id": 81,
+        "name": "PowerCAdd",
+        "points": 3
+      },
+      {
+        "id": 13,
+        "name": "Expert",
+        "points": -1
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 812,
+          "name": "Akito Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_white.png"
+        },
+        {
+          "id": 527,
+          "name": "Uroktor Scale",
+          "count": 1,
+          "iconPath": "assets/icons/items/scale_red.png"
+        },
+        {
+          "id": 225,
+          "name": "Dragonite Ore",
+          "count": 1,
+          "iconPath": "assets/icons/items/ore_green.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 163,
+    "name": "ClsRngCt Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "white",
+    "iconPath": "assets/icons/items/jewel_white.png",
+    "skills": [
+      {
+        "id": 82,
+        "name": "RazorCAdd",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 358,
+          "name": "Spongy Hide+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_yellow.png"
+        },
+        {
+          "id": 355,
+          "name": "Ludroth Hide+",
+          "count": 1,
+          "iconPath": "assets/icons/items/hide_lime.png"
+        }
+      ]
+    ]
+  },
+  {
+    "id": 164,
+    "name": "FatigeCt Jwl",
+    "slots": 1,
+    "rarity": 4,
+    "price": 200,
+    "color": "yellow",
+    "iconPath": "assets/icons/items/jewel_yellow.png",
+    "skills": [
+      {
+        "id": 94,
+        "name": "FatigeCAdd",
+        "points": 2
+      }
+    ],
+    "create": [
+      [
+        {
+          "id": 811,
+          "name": "Suiko Jewel",
+          "count": 1,
+          "iconPath": "assets/icons/items/jewel_cyan.png"
+        },
+        {
+          "id": 194,
+          "name": "Sm Goldenfish",
+          "count": 2,
+          "iconPath": "assets/icons/items/fish_yellow.png"
+        },
+        {
+          "id": 239,
+          "name": "Med Mnster Bone",
+          "count": 1,
+          "iconPath": "assets/icons/items/bone_yellow.png"
+        }
+      ]
+    ]
+  }
+]

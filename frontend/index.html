@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>MH3rd Compendium — Yukumo Guild Atelier</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="appHeader" data-page="home"></div>
+
+  <main class="page-shell">
+    <section class="hero-banner">
+      <div>
+        <div class="hero-eyebrow" data-i18n="home.eyebrow">Monster Hunter Portable 3rd • ฐานข้อมูลนักล่า</div>
+        <h1><span data-i18n="home.title">จัดเซตชุดเกราะ อาวุธ และเครื่องราง</span> <span style="color:var(--color-accent);">MH3rd PSP</span></h1>
+        <p class="hero-desc" data-i18n="home.desc">
+          ศูนย์รวมข้อมูลสำหรับเหล่านักล่าแห่งหมู่บ้านยุกุโมะ วางแผนผสมชุดเกราะ 6 ส่วนพร้อมเครื่องรางและเพชร ค้นหาอาวุธครบ 12 สาย และตรวจสอบ Drop Rate มอนสเตอร์
+        </p>
+        <div class="hero-actions">
+          <a href="armor.html" class="btn btn-primary" data-i18n="home.ctaArmor">เริ่มจัดเซตชุดเกราะ</a>
+          <a href="weapon.html" class="btn btn-secondary" data-i18n="home.ctaWeapon">คลังอาวุธ 12 สาย</a>
+          <a href="charm.html" class="btn btn-ghost" data-i18n="home.ctaCharm">ค้นหาเครื่องราง</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img
+          src="assets/guild-logo.png"
+          alt="MH3rd Compendium Guild Crest"
+          style="border-radius:16px;border:1px solid var(--color-border-accent);"
+        >
+      </div>
+    </section>
+
+    <section class="bento-stats" aria-label="Database Stats">
+      <article class="stat-card">
+        <div class="stat-label" data-i18n="home.statArmors">ชุดเกราะทั้งหมดในฐานข้อมูล</div>
+        <div class="stat-value" id="statTotalArmors">...</div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-label" data-i18n="home.statWeapons">อาวุธครบ 12 ประเภท</div>
+        <div class="stat-value" id="statTotalWeapons">...</div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-label" data-i18n="home.statMonsters">มอนสเตอร์ (Carve &amp; Shiny Drop)</div>
+        <div class="stat-value" id="statTotalCharms">...</div>
+      </article>
+    </section>
+
+    <section class="feature-grid" aria-label="Features">
+      <article class="feature-card">
+        <div>
+          <h2><span class="icon-svg" id="iconCardArmor"></span><span data-i18n="home.card1Title">Armor Set Builder</span></h2>
+          <p data-i18n="home.card1Desc">เลือกผสมชุดเกราะ 6 ส่วนร่วมกับเครื่องรางและเพชรเจาะรู พร้อมสรุป Active Skills และค่าป้องกันทันที</p>
+        </div>
+        <a href="armor.html" class="btn btn-secondary" data-i18n="home.card1Btn">เปิด Armor Builder</a>
+      </article>
+
+      <article class="feature-card">
+        <div>
+          <h2><span class="icon-svg" id="iconCardWeapon"></span><span data-i18n="home.card2Title">Weapon Armory</span></h2>
+          <p data-i18n="home.card2Desc">ค้นหาอาวุธทั้ง 12 ประเภท ดูแถบ Sharpness (+0/+1), วัตถุดิบ Craft/Upgrade, รูป 360° และสายอัปเกรด</p>
+        </div>
+        <a href="weapon.html" class="btn btn-secondary" data-i18n="home.card2Btn">เปิดคลังอาวุธ</a>
+      </article>
+
+      <article class="feature-card">
+        <div>
+          <h2><span class="icon-svg" id="iconCardCharm"></span><span data-i18n="home.card3Title">Monster &amp; Item Codex</span></h2>
+          <p data-i18n="home.card3Desc">ค้นหามอนสเตอร์ 60 ชนิดพร้อมตาราง Drop Rate (Low/High) และไอเทมทั้งหมด 813 ชิ้นในเกม</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="monster.html" class="btn btn-secondary" data-i18n="home.btnMonsters">มอนสเตอร์</a>
+          <a href="item.html" class="btn btn-ghost" data-i18n="home.btnItems">คลังไอเทม</a>
+          <a href="charm.html" class="btn btn-ghost" data-i18n="home.btnCharms">เครื่องราง</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api/httpClient.js"></script>
+  <script src="js/api/armorApi.js"></script>
+  <script src="js/api/weaponApi.js"></script>
+  <script src="js/api/charmApi.js"></script>
+  <script src="js/api/monsterApi.js"></script>
+  <script src="js/i18n/translations.js"></script>
+  <script src="js/components/icons.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

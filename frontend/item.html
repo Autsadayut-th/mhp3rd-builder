@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Item Codex — MH3rd Compendium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="appHeader" data-page="item"></div>
+
+  <main class="page-shell">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Item <span>Codex</span></h1>
+        <p class="page-subtitle" data-i18n="item.subtitle">ฐานข้อมูลไอเทมและวัตถุดิบทั้งหมด 813 ชิ้น พร้อมไอคอน ราคา และรายการอุปกรณ์ที่นำไปคราฟต์</p>
+      </div>
+      <span id="itemCountLabel" style="color:var(--color-text-muted);font-size:0.9rem;"></span>
+    </div>
+
+    <section class="filter-bar" aria-label="Item Filters">
+      <div class="search-field">
+        <span id="itemSearchIconSlot"></span>
+        <input type="text" id="itemSearchInput" aria-label="Search Items" data-i18n-placeholder="item.searchPh" placeholder="ค้นหาชื่อไอเทมหรือวัตถุดิบ...">
+      </div>
+      <select id="itemRarityFilter" aria-label="Filter by Rarity">
+        <option value="" data-i18n="armor.allRarities">ทุก Rarity</option>
+      </select>
+      <button type="button" id="itemResetBtn" class="btn btn-ghost" data-i18n="common.clearFilters">ล้างตัวกรอง</button>
+    </section>
+
+    <div class="weapon-split">
+      <div id="itemListContainer">
+        <div class="status-banner">Loading...</div>
+      </div>
+
+      <aside class="summary-panel" id="itemDetailPanel" aria-live="polite">
+        <div class="summary-header">
+          <h2 data-i18n="item.detailTitle">รายละเอียดไอเทม</h2>
+        </div>
+        <p class="empty-slot-hint" data-i18n="item.detailEmpty">คลิกเลือกไอเทมทางซ้ายเพื่อดูราคา Rarity และจำนวนอุปกรณ์ที่ใช้วัตถุดิบนี้ในการสร้าง</p>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api/httpClient.js"></script>
+  <script src="js/api/itemApi.js"></script>
+  <script src="js/utils/dom.js"></script>
+  <script src="js/i18n/translations.js"></script>
+  <script src="js/components/icons.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/pages/itemPage.js"></script>
+</body>
+</html>

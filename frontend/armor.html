@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Armor Atelier — MH3rd Compendium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="appHeader" data-page="armor"></div>
+
+  <main class="page-shell">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Armor <span>Atelier</span></h1>
+        <p class="page-subtitle" data-i18n="armor.subtitle">ผสมชุดเกราะ 6 ส่วนร่วมกับเพชรและเครื่องราง หรือดูตารางเกราะและคู่มือสกิลทั้งหมด</p>
+      </div>
+
+      <div class="view-tabs" role="tablist" aria-label="Armor Views">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-view="builder" id="tabBuilder" data-i18n="armor.tabBuilder">
+          จัดเซตเกราะ
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-view="codex" id="tabCodex" data-i18n="armor.tabCodex">
+          ตารางทั้งหมด
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-view="skills" id="tabSkills" data-i18n="armor.tabSkills">
+          คู่มือสกิล (100)
+        </button>
+      </div>
+    </div>
+
+    <section class="filter-bar" aria-label="Armor Filters">
+      <div class="search-field">
+        <span id="searchIconSlot"></span>
+        <input type="text" id="armorSearchInput" aria-label="Search Armor" data-i18n-placeholder="armor.searchPh" placeholder="ค้นหาชื่อชุดเกราะ, ซีรีส์ หรือสกิล...">
+      </div>
+      <select id="rankFilter" aria-label="Filter by Rank">
+        <option value="" data-i18n="armor.allRanks">ทุก Rank</option>
+      </select>
+      <select id="classFilter" aria-label="Filter by Class">
+        <option value="" data-i18n="armor.allClasses">ทุก Class</option>
+      </select>
+      <button type="button" id="resetBuilderBtn" class="btn btn-ghost" data-i18n="armor.reset">ล้างที่เลือก</button>
+    </section>
+
+    <section id="builderView">
+      <div class="fullset-bar">
+        <select id="fullSetSeriesSelect" aria-label="Full Set by Series">
+          <option value="" data-i18n="armor.fullSetPh">-- ใส่ครบเซตอัตโนมัติ (ตามซีรีส์) --</option>
+        </select>
+        <button type="button" id="applyFullSetBtn" class="btn btn-secondary" data-i18n="armor.applyFullSet">ใส่ครบเซต</button>
+        <button type="button" id="copySetLinkBtn" class="btn btn-ghost" data-i18n="armor.copyLink">คัดลอกลิงก์เซต</button>
+      </div>
+      <div class="atelier-layout">
+        <div id="armorSelectGrid">
+          <div class="status-banner">Loading...</div>
+        </div>
+
+        <aside class="summary-panel" id="armorResult" aria-live="polite">
+          <div class="summary-header">
+            <h2 data-i18n="armor.summaryTitle">สรุปสกิลของเซต</h2>
+          </div>
+          <p class="empty-slot-hint" data-i18n="armor.summaryEmpty">เลือกชิ้นส่วนชุดเกราะทางซ้ายเพื่อดู Active Skills, ค่าป้องกัน และสล็อตเพชร</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="codexView" style="display:none;">
+      <div class="codex-toolbar">
+        <div class="type-pills" id="codexTypePills" role="group" aria-label="Armor Slot Filter">
+          <button type="button" class="pill-btn active" data-type="" data-i18n="armor.allTypes">ทั้งหมด</button>
+          <button type="button" class="pill-btn" data-type="head"><img src="assets/icons/equipment/hlm.png" alt="">Head</button>
+          <button type="button" class="pill-btn" data-type="chest"><img src="assets/icons/equipment/plt.png" alt="">Chest</button>
+          <button type="button" class="pill-btn" data-type="arms"><img src="assets/icons/equipment/arm.png" alt="">Arms</button>
+          <button type="button" class="pill-btn" data-type="waist"><img src="assets/icons/equipment/wst.png" alt="">Waist</button>
+          <button type="button" class="pill-btn" data-type="legs"><img src="assets/icons/equipment/leg.png" alt="">Legs</button>
+          <button type="button" class="pill-btn" data-type="accessory"><img src="assets/icons/equipment/tln.png" alt="">Accessory</button>
+        </div>
+        <span id="codexCountLabel" style="color:var(--color-text-muted);font-size:0.9rem;"></span>
+      </div>
+
+      <div class="codex-toolbar">
+        <div class="type-pills" id="codexRarityPills" role="group" aria-label="Rarity Filter">
+          <button type="button" class="pill-btn active" data-rarity="">All</button>
+        </div>
+      </div>
+
+      <div id="armorTables"></div>
+    </section>
+
+    <section id="skillsView" style="display:none;">
+      <div id="skillsGuideContainer">
+        <div class="status-banner">Loading...</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api/httpClient.js"></script>
+  <script src="js/api/armorApi.js"></script>
+  <script src="js/utils/dom.js"></script>
+  <script src="js/i18n/translations.js"></script>
+  <script src="js/components/icons.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/pages/armorSelectGrid.js"></script>
+  <script src="js/pages/armorTable.js"></script>
+</body>
+</html>

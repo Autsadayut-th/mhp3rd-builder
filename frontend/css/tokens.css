@@ -1,0 +1,99 @@
+/* Three-Layer Design Token Architecture (Primitive -> Semantic -> Component)
+   Theme: Yukumo Obsidian & Gold (Monster Hunter 3rd PSP) */
+
+:root {
+  /* =========================================================
+     1. PRIMITIVE TOKENS (Raw palette, typography, spacing)
+     ========================================================= */
+  --raw-obsidian-950: #0d0f12;
+  --raw-obsidian-900: #13161c;
+  --raw-obsidian-800: #171a21;
+  --raw-obsidian-700: #1f242d;
+  --raw-obsidian-600: #2b323f;
+
+  --raw-gold-500: #f5b700;
+  --raw-gold-400: #ffd043;
+  --raw-gold-600: #c89100;
+  --raw-gold-900: rgba(245, 183, 0, 0.14);
+
+  --raw-slate-100: #f3f5f8;
+  --raw-slate-300: #c4cbd6;
+  --raw-slate-400: #939dad;
+  --raw-slate-600: #3c4454;
+
+  --raw-green-400: #4ade80;
+  --raw-green-900: rgba(34, 197, 94, 0.14);
+  --raw-red-400: #f87171;
+  --raw-red-900: rgba(239, 68, 68, 0.15);
+  --raw-sky-400: #38bdf8;
+  --raw-sky-900: rgba(56, 189, 248, 0.14);
+
+  --raw-font-heading: 'Chakra Petch', 'Kanit', sans-serif;
+  --raw-font-body: 'Kanit', Tahoma, Arial, sans-serif;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+
+  /* =========================================================
+     2. SEMANTIC TOKENS (Purpose aliases)
+     ========================================================= */
+  --color-bg-canvas: var(--raw-obsidian-950);
+  --color-bg-surface: var(--raw-obsidian-800);
+  --color-bg-elevated: var(--raw-obsidian-700);
+  --color-bg-muted: var(--raw-obsidian-900);
+
+  --color-text-primary: var(--raw-slate-100);
+  --color-text-secondary: var(--raw-slate-300);
+  --color-text-muted: var(--raw-slate-400);
+  --color-text-on-accent: var(--raw-obsidian-950);
+
+  --color-accent: var(--raw-gold-500);
+  --color-accent-hover: var(--raw-gold-400);
+  --color-accent-active: var(--raw-gold-600);
+  --color-accent-soft: var(--raw-gold-900);
+
+  --color-border-subtle: var(--raw-obsidian-600);
+  --color-border-strong: var(--raw-slate-600);
+  --color-border-accent: rgba(245, 183, 0, 0.45);
+
+  --color-success: var(--raw-green-400);
+  --color-success-bg: var(--raw-green-900);
+  --color-danger: var(--raw-red-400);
+  --color-danger-bg: var(--raw-red-900);
+  --color-info: var(--raw-sky-400);
+  --color-info-bg: var(--raw-sky-900);
+
+  --font-heading: var(--raw-font-heading);
+  --font-body: var(--raw-font-body);
+
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-glow: 0 0 0 1px rgba(245, 183, 0, 0.2), 0 12px 32px rgba(0, 0, 0, 0.48);
+  --focus-ring: 0 0 0 3px rgba(245, 183, 0, 0.45);
+
+  /* =========================================================
+     3. COMPONENT TOKENS
+     ========================================================= */
+  --header-bg: rgba(19, 22, 28, 0.92);
+  --header-border: var(--color-border-subtle);
+  --card-bg: var(--color-bg-surface);
+  --card-border: var(--color-border-subtle);
+  --input-bg: var(--color-bg-muted);
+  --input-border: var(--color-border-strong);
+  --btn-primary-bg: var(--color-accent);
+  --btn-primary-text: var(--color-text-on-accent);
+}

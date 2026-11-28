@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Charm Finder &amp; Kelbi Table — MH3rd Compendium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="appHeader" data-page="charm"></div>
+
+  <main class="page-shell">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Charm <span>Finder &amp; Table</span></h1>
+        <p class="page-subtitle" data-i18n="charm.subtitle">ค้นหาเครื่องรางจากฐานข้อมูล 129,600 ชิ้น หรือเช็ก Charm Table (1–12) ด้วยเควส Kelbi Horn</p>
+      </div>
+
+      <div class="view-tabs" role="tablist" aria-label="Charm Tools">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" id="tabCharmSearch" data-i18n="charm.tabSearch">
+          ค้นหาเครื่องราง
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" id="tabKelbiFinder" data-i18n="charm.tabKelbi">
+          เช็ก Table (Kelbi Horn)
+        </button>
+      </div>
+    </div>
+
+    <section id="charmSearchView">
+      <section class="filter-bar" aria-label="Charm Filters">
+        <select id="charmSkill1Filter" aria-label="Skill 1">
+          <option value="" data-i18n="charm.skill1Ph">-- เลือก Skill 1 --</option>
+        </select>
+        <select id="charmMinPointsFilter" aria-label="Min Points">
+          <option value="" data-i18n="charm.minPtsPh">แต้มขั้นต่ำ (ทั้งหมด)</option>
+          <option value="1">+1+</option>
+          <option value="3">+3+</option>
+          <option value="5">+5+</option>
+          <option value="7">+7+</option>
+          <option value="10">+10</option>
+        </select>
+        <select id="charmSkill2Filter" aria-label="Skill 2">
+          <option value="" data-i18n="charm.skill2Ph">-- เลือก Skill 2 --</option>
+        </select>
+        <select id="charmSlotFilter" aria-label="Min Slots">
+          <option value="" data-i18n="weapon.allSlots">ทุกสล็อต</option>
+          <option value="1">1+ Slots</option>
+          <option value="2">2+ Slots</option>
+          <option value="3">3 Slots</option>
+        </select>
+        <select id="charmRarityFilter" aria-label="Talisman Rarity">
+          <option value="" data-i18n="charm.allRarities">ทุกระดับ Talisman</option>
+        </select>
+        <select id="charmTableFilter" aria-label="Charm Table">
+          <option value="" data-i18n="charm.allTables">ทุก Table (1–12)</option>
+        </select>
+        <button type="button" id="charmResetBtn" class="btn btn-ghost" data-i18n="common.clearFilters">ล้างตัวกรอง</button>
+      </section>
+
+      <div class="codex-toolbar">
+        <span id="charmCountLabel" style="color:var(--color-text-muted);font-size:0.92rem;"></span>
+      </div>
+
+      <div id="charmListContainer">
+        <div class="status-banner">Loading...</div>
+      </div>
+    </section>
+
+    <section id="kelbiFinderView" style="display:none;">
+      <div class="codex-toolbar">
+        <p class="page-subtitle" style="margin:0;" data-i18n="charm.kelbiDesc">เลือกรางวัลที่ได้รับจากเควสส่ง Kelbi Horn ("Prescription Pick-Up") ทีละช่องเพื่อระบุ Charm Table</p>
+        <button type="button" id="kelbiResetBtn" class="btn btn-ghost" data-i18n="charm.kelbiReset">รีเซ็ตช่องรางวัล</button>
+      </div>
+
+      <div class="kelbi-slots-grid" id="kelbiSlotsGrid"></div>
+
+      <div id="kelbiResultsContainer"></div>
+
+      <details style="margin-top:24px;background:var(--card-bg);border:1px solid var(--card-border);border-radius:var(--radius-md);padding:16px;">
+        <summary style="cursor:pointer;color:var(--color-accent);font-weight:600;" data-i18n="charm.kelbiTutorial">วิธีเช็ก Charm Table ด้วย Kelbi Horn (6 ขั้นตอน)</summary>
+        <div class="tutorial-grid">
+          <div class="tutorial-card"><strong>1.</strong> <span data-i18n="charm.step1">พก Kelbi Horns ใส่กระเป๋าแล้ว Save ที่เตียง จากนั้นปิดเกม</span><img src="assets/rewards/tutorial/Step_0.png" alt="Step 1" loading="lazy"></div>
+          <div class="tutorial-card"><strong>2.</strong> <span data-i18n="charm.step2">เปิดเกมให้ตรงวินาทีที่ต้องการในตาราง</span><img src="assets/rewards/tutorial/Step_1.png" alt="Step 2" loading="lazy"></div>
+          <div class="tutorial-card"><strong>3.</strong> <span data-i18n="charm.step3">คุยกับหัวหน้าหมู่บ้าน</span><img src="assets/rewards/tutorial/Step_2.png" alt="Step 3" loading="lazy"></div>
+          <div class="tutorial-card"><strong>4.</strong> <span data-i18n="charm.step4">รับเควส "Prescription Pick-Up"</span><img src="assets/rewards/tutorial/Step_3.png" alt="Step 4" loading="lazy"></div>
+          <div class="tutorial-card"><strong>5.</strong> <span data-i18n="charm.step5">ส่ง Kelbi Horns แล้วดูรางวัลที่ออก</span><img src="assets/rewards/tutorial/Step_4.png" alt="Step 5" loading="lazy"></div>
+          <div class="tutorial-card"><strong>6.</strong> <span data-i18n="charm.step6">กรอกรางวัลทั้ง 10 ช่องด้านบนเพื่อดู Table</span><img src="assets/rewards/tutorial/Step_5.png" alt="Step 6" loading="lazy"></div>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api/httpClient.js"></script>
+  <script src="js/api/charmApi.js"></script>
+  <script src="js/utils/dom.js"></script>
+  <script src="js/i18n/translations.js"></script>
+  <script src="js/components/icons.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/pages/charmPage.js"></script>
+</body>
+</html>

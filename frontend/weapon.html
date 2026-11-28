@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Weapon Armory — MH3rd Compendium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="appHeader" data-page="weapon"></div>
+
+  <main class="page-shell">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Weapon <span>Armory</span></h1>
+        <p class="page-subtitle" data-i18n="weapon.subtitle">ฐานข้อมูลอาวุธทั้ง 12 ประเภท (987 ชิ้น) พร้อมรูป 360°, Sharpness, กระสุน, วัตถุดิบ และสายอัปเกรด</p>
+      </div>
+    </div>
+
+    <div class="codex-toolbar">
+      <div class="type-pills" id="weaponTypePills" role="group" aria-label="Weapon Class Filter">
+        <button type="button" class="pill-btn active" data-type="" data-i18n="common.all">ทั้งหมด</button>
+      </div>
+      <span id="weaponCountLabel" style="color:var(--color-text-muted);font-size:0.9rem;"></span>
+    </div>
+
+    <div class="codex-toolbar">
+      <div class="type-pills" id="weaponRarityPills" role="group" aria-label="Rarity Filter">
+        <button type="button" class="pill-btn active" data-rarity="">All</button>
+      </div>
+    </div>
+
+    <section class="filter-bar" aria-label="Weapon Filters">
+      <div class="search-field">
+        <span id="weaponSearchIconSlot"></span>
+        <input type="text" id="weaponSearchInput" aria-label="Search Weapons" data-i18n-placeholder="weapon.searchPh" placeholder="ค้นหาชื่ออาวุธ, ธาตุ หรือวัตถุดิบ...">
+      </div>
+      <select id="weaponSpecialFilter" aria-label="Filter by Element">
+        <option value="" data-i18n="weapon.allSpecials">ทุกธาตุ/สถานะ</option>
+      </select>
+      <select id="weaponSlotFilter" aria-label="Filter by Slots">
+        <option value="" data-i18n="weapon.allSlots">ทุกสล็อต</option>
+        <option value="1">1+ Slots</option>
+        <option value="2">2+ Slots</option>
+        <option value="3">3 Slots</option>
+      </select>
+      <button type="button" id="weaponResetBtn" class="btn btn-ghost" data-i18n="common.clearFilters">ล้างตัวกรอง</button>
+    </section>
+
+    <div class="weapon-split">
+      <div id="weaponListContainer">
+        <div class="status-banner">Loading...</div>
+      </div>
+
+      <aside class="summary-panel" id="weaponDetailPanel" aria-live="polite">
+        <div class="summary-header">
+          <h2 data-i18n="weapon.detailTitle">รายละเอียดอาวุธ</h2>
+        </div>
+        <p class="empty-slot-hint" data-i18n="weapon.detailEmpty">คลิกเลือกอาวุธจากตารางทางซ้ายเพื่อดูรูป 360°, วัตถุดิบ, สายอัปเกรด และค่าเฉพาะสาย</p>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api/httpClient.js"></script>
+  <script src="js/api/weaponApi.js"></script>
+  <script src="js/utils/dom.js"></script>
+  <script src="js/i18n/translations.js"></script>
+  <script src="js/components/icons.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/pages/weaponPage.js"></script>
+</body>
+</html>

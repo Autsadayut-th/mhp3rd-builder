@@ -1,0 +1,2191 @@
+{
+  "skills": [
+    {
+      "id": 1,
+      "name": "Torso Up",
+      "copy": "plt",
+      "bounds": [],
+      "description": "คูณแต้มสกิลทั้งหมดของเกราะส่วนลำตัว (Chest) เป็น 2 เท่า",
+      "descriptionEn": "Doubles all skill points on your equipped Chest armor."
+    },
+    {
+      "id": 2,
+      "name": "Poison",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Poison Negated",
+          "description": "ป้องกันสถานะพิษโดยสมบูรณ์",
+          "descriptionEn": "Prevents Poison completely."
+        },
+        {
+          "points": -10,
+          "activeName": "Poison [x2]",
+          "description": "ความเสียหายจากพิษแรงขึ้น 2 เท่า",
+          "descriptionEn": "Doubles Poison damage taken."
+        }
+      ],
+      "description": "ป้องกันสถานะพิษโดยสมบูรณ์",
+      "descriptionEn": "Prevents Poison completely."
+    },
+    {
+      "id": 3,
+      "name": "Paralysis",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Parlysis Negatd",
+          "description": "ป้องกันสถานะอัมพาตโดยสมบูรณ์",
+          "descriptionEn": "Prevents Paralysis completely."
+        },
+        {
+          "points": -10,
+          "activeName": "Paralysis [x2]",
+          "description": "ระยะเวลาติดอัมพาตนานขึ้น 2 เท่า",
+          "descriptionEn": "Doubles Paralysis duration."
+        }
+      ],
+      "description": "ป้องกันสถานะอัมพาตโดยสมบูรณ์",
+      "descriptionEn": "Prevents Paralysis completely."
+    },
+    {
+      "id": 4,
+      "name": "Sleep",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Sleep Negated",
+          "description": "ป้องกันสถานะหลับโดยสมบูรณ์",
+          "descriptionEn": "Prevents Sleep completely."
+        },
+        {
+          "points": -10,
+          "activeName": "Sleep [x2]",
+          "description": "ระยะเวลาหลับนานขึ้น 2 เท่า",
+          "descriptionEn": "Doubles Sleep duration."
+        }
+      ],
+      "description": "ป้องกันสถานะหลับโดยสมบูรณ์",
+      "descriptionEn": "Prevents Sleep completely."
+    },
+    {
+      "id": 5,
+      "name": "Stun",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Stun Negated",
+          "description": "ป้องกันสถานะมึนงง (Stun) โดยสมบูรณ์",
+          "descriptionEn": "Prevents Stun completely."
+        },
+        {
+          "points": 10,
+          "activeName": "Stun Halved",
+          "description": "ลดระยะเวลามึนงงลงครึ่งหนึ่ง",
+          "descriptionEn": "Halves Stun duration."
+        },
+        {
+          "points": -10,
+          "activeName": "Stun [x2]",
+          "description": "ระยะเวลามึนงงนานขึ้น 2 เท่า",
+          "descriptionEn": "Doubles Stun duration."
+        }
+      ],
+      "description": "ป้องกันสถานะมึนงง (Stun) โดยสมบูรณ์",
+      "descriptionEn": "Prevents Stun completely."
+    },
+    {
+      "id": 6,
+      "name": "Mud/Snow",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Mud/Snow Res",
+          "description": "ป้องกันสถานะติดโคลนและหิมะ",
+          "descriptionEn": "Negates Muddy and Snowman statuses."
+        }
+      ],
+      "description": "ป้องกันสถานะติดโคลนและหิมะ",
+      "descriptionEn": "Negates Muddy and Snowman statuses."
+    },
+    {
+      "id": 7,
+      "name": "Sense",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Sneak",
+          "description": "มอนสเตอร์เล็งเป้าหมายที่เราน้อยลง",
+          "descriptionEn": "Makes monsters less likely to target you."
+        },
+        {
+          "points": -10,
+          "activeName": "Taunt",
+          "description": "มอนสเตอร์เล็งเป้าหมายที่เราบ่อยขึ้น",
+          "descriptionEn": "Makes monsters more likely to target you."
+        }
+      ],
+      "description": "มอนสเตอร์เล็งเป้าหมายที่เราน้อยลง",
+      "descriptionEn": "Makes monsters less likely to target you."
+    },
+    {
+      "id": 8,
+      "name": "Health",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Health +50",
+          "description": "เพิ่ม HP สูงสุด +50",
+          "descriptionEn": "Increases Max Health by +50."
+        },
+        {
+          "points": 10,
+          "activeName": "Health +20",
+          "description": "เพิ่ม HP สูงสุด +20",
+          "descriptionEn": "Increases Max Health by +20."
+        },
+        {
+          "points": -10,
+          "activeName": "Health -10",
+          "description": "ลด HP สูงสุด -10",
+          "descriptionEn": "Decreases Max Health by -10."
+        },
+        {
+          "points": -15,
+          "activeName": "Health -30",
+          "description": "ลด HP สูงสุด -30",
+          "descriptionEn": "Decreases Max Health by -30."
+        }
+      ],
+      "description": "เพิ่ม HP สูงสุด +50",
+      "descriptionEn": "Increases Max Health by +50."
+    },
+    {
+      "id": 9,
+      "name": "Rec Speed",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Recovery Spd +2",
+          "description": "ฟื้นฟูแถบเลือดแดงเร็วขึ้น 4 เท่า",
+          "descriptionEn": "Quadruples red gauge recovery speed."
+        },
+        {
+          "points": 10,
+          "activeName": "Recovery Spd +1",
+          "description": "ฟื้นฟูแถบเลือดแดงเร็วขึ้น 2 เท่า",
+          "descriptionEn": "Doubles red gauge recovery speed."
+        },
+        {
+          "points": -10,
+          "activeName": "Recovery Spd -1",
+          "description": "ฟื้นฟูแถบเลือดแดงช้าลงครึ่งหนึ่ง",
+          "descriptionEn": "Halves red gauge recovery speed."
+        },
+        {
+          "points": -15,
+          "activeName": "Recovery Spd -2",
+          "description": "ฟื้นฟูแถบเลือดแดงช้าลง 4 เท่า",
+          "descriptionEn": "Quarters red gauge recovery speed."
+        }
+      ],
+      "description": "ฟื้นฟูแถบเลือดแดงเร็วขึ้น 4 เท่า",
+      "descriptionEn": "Quadruples red gauge recovery speed."
+    },
+    {
+      "id": 10,
+      "name": "Sharpness",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Sharp Sword",
+          "description": "ลดความคมอาวุธช้าลงครึ่งหนึ่ง (Razor Sharp)",
+          "descriptionEn": "Halves weapon sharpness loss (Razor Sharp)."
+        },
+        {
+          "points": -10,
+          "activeName": "Blunt",
+          "description": "ความคมอาวุธลดลงเร็วขึ้น 2 เท่า",
+          "descriptionEn": "Doubles weapon sharpness loss."
+        }
+      ],
+      "description": "ลดความคมอาวุธช้าลงครึ่งหนึ่ง (Razor Sharp)",
+      "descriptionEn": "Halves weapon sharpness loss (Razor Sharp)."
+    },
+    {
+      "id": 11,
+      "name": "Artisan",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Sharpness +1",
+          "description": "เพิ่มเกจความคมอาวุธขึ้น 1 ระดับ (Sharpness +1)",
+          "descriptionEn": "Extends weapon sharpness bar by 1 tier (Sharpness +1)."
+        }
+      ],
+      "description": "เพิ่มเกจความคมอาวุธขึ้น 1 ระดับ (Sharpness +1)",
+      "descriptionEn": "Extends weapon sharpness bar by 1 tier (Sharpness +1)."
+    },
+    {
+      "id": 12,
+      "name": "Fencing",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "ESP",
+          "description": "ฟันไม่เด้งเกราะมอนสเตอร์ (Mind's Eye)",
+          "descriptionEn": "Prevents melee attacks from bouncing off monsters."
+        }
+      ],
+      "description": "ฟันไม่เด้งเกราะมอนสเตอร์ (Mind's Eye)",
+      "descriptionEn": "Prevents melee attacks from bouncing off monsters."
+    },
+    {
+      "id": 13,
+      "name": "Expert",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 20,
+          "activeName": "Rcklss Abndn +3",
+          "description": "เพิ่ม Affinity +30%",
+          "descriptionEn": "Increases Affinity by +30%."
+        },
+        {
+          "points": 15,
+          "activeName": "Rcklss Abndn +2",
+          "description": "เพิ่ม Affinity +20%",
+          "descriptionEn": "Increases Affinity by +20%."
+        },
+        {
+          "points": 10,
+          "activeName": "Rcklss Abndn +1",
+          "description": "เพิ่ม Affinity +10%",
+          "descriptionEn": "Increases Affinity by +10%."
+        },
+        {
+          "points": -10,
+          "activeName": "Rcklss Abndn -1",
+          "description": "ลด Affinity -5%",
+          "descriptionEn": "Decreases Affinity by -5%."
+        },
+        {
+          "points": -15,
+          "activeName": "Rcklss Abndn -2",
+          "description": "ลด Affinity -10%",
+          "descriptionEn": "Decreases Affinity by -10%."
+        },
+        {
+          "points": -20,
+          "activeName": "Rcklss Abndn -3",
+          "description": "ลด Affinity -15%",
+          "descriptionEn": "Decreases Affinity by -15%."
+        }
+      ],
+      "description": "เพิ่ม Affinity +30%",
+      "descriptionEn": "Increases Affinity by +30%."
+    },
+    {
+      "id": 14,
+      "name": "Sharpener",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Spd Sharpening",
+          "description": "ลับคมอาวุธเร็วขึ้นมาก (เหลือ 1 ที)",
+          "descriptionEn": "Greatly speeds up weapon sharpening (1 stroke)."
+        },
+        {
+          "points": -10,
+          "activeName": "Slow Sharpening",
+          "description": "ลับคมอาวุธช้าลง (เพิ่มเป็น 5 ที)",
+          "descriptionEn": "Slows down weapon sharpening (5 strokes)."
+        }
+      ],
+      "description": "ลับคมอาวุธเร็วขึ้นมาก (เหลือ 1 ที)",
+      "descriptionEn": "Greatly speeds up weapon sharpening (1 stroke)."
+    },
+    {
+      "id": 15,
+      "name": "Guard",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Guard +2",
+          "description": "ลดการกระเด็นและ Stamina ที่เสียตอนตั้งการ์ดลงมาก",
+          "descriptionEn": "Greatly reduces knockback and stamina drain when blocking."
+        },
+        {
+          "points": 10,
+          "activeName": "Guard +1",
+          "description": "ลดการกระเด็นและ Stamina ที่เสียตอนตั้งการ์ด",
+          "descriptionEn": "Reduces knockback and stamina drain when blocking."
+        },
+        {
+          "points": -10,
+          "activeName": "Guard -1",
+          "description": "ตั้งการ์ดแล้วกระเด็นง่ายขึ้น",
+          "descriptionEn": "Increases knockback and stamina drain when blocking."
+        }
+      ],
+      "description": "ลดการกระเด็นและ Stamina ที่เสียตอนตั้งการ์ดลงมาก",
+      "descriptionEn": "Greatly reduces knockback and stamina drain when blocking."
+    },
+    {
+      "id": 16,
+      "name": "Guard Up",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Guard Inc",
+          "description": "สามารถตั้งการ์ดป้องกันท่าโจมตีที่ปกติกันไม่ได้",
+          "descriptionEn": "Allows blocking otherwise unblockable monster attacks."
+        }
+      ],
+      "description": "สามารถตั้งการ์ดป้องกันท่าโจมตีที่ปกติกันไม่ได้",
+      "descriptionEn": "Allows blocking otherwise unblockable monster attacks."
+    },
+    {
+      "id": 17,
+      "name": "Auto-Guard",
+      "copy": null,
+      "bounds": [],
+      "description": "ตั้งการ์ดอัตโนมัติเมื่อหันหน้าเข้าหาการโจมตี (ต้องใช้อาวุธที่มีการ์ด)",
+      "descriptionEn": "Automatically blocks attacks while facing the monster (requires a shield)."
+    },
+    {
+      "id": 18,
+      "name": "Reload Spd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 20,
+          "activeName": "Reload Spd +3",
+          "description": "รีโหลดกระสุนปืนเร็วขึ้นระดับ +3",
+          "descriptionEn": "Increases Bowgun reload speed (+3)."
+        },
+        {
+          "points": 15,
+          "activeName": "Reload Spd +2",
+          "description": "รีโหลดกระสุนปืนเร็วขึ้นระดับ +2",
+          "descriptionEn": "Increases Bowgun reload speed (+2)."
+        },
+        {
+          "points": 10,
+          "activeName": "Reload Spd +1",
+          "description": "รีโหลดกระสุนปืนเร็วขึ้นระดับ +1",
+          "descriptionEn": "Increases Bowgun reload speed (+1)."
+        },
+        {
+          "points": -10,
+          "activeName": "Reload Spd -1",
+          "description": "รีโหลดกระสุนช้าลงระดับ -1",
+          "descriptionEn": "Decreases Bowgun reload speed (-1)."
+        },
+        {
+          "points": -15,
+          "activeName": "Reload Spd -2",
+          "description": "รีโหลดกระสุนช้าลงระดับ -2",
+          "descriptionEn": "Decreases Bowgun reload speed (-2)."
+        },
+        {
+          "points": -20,
+          "activeName": "Reload Spd -3",
+          "description": "รีโหลดกระสุนช้าลงระดับ -3",
+          "descriptionEn": "Decreases Bowgun reload speed (-3)."
+        }
+      ],
+      "description": "รีโหลดกระสุนปืนเร็วขึ้นระดับ +3",
+      "descriptionEn": "Increases Bowgun reload speed (+3)."
+    },
+    {
+      "id": 19,
+      "name": "Recoil",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 20,
+          "activeName": "RecoilReductn+3",
+          "description": "ลดแรงถีบปืนระดับ +3",
+          "descriptionEn": "Reduces Bowgun recoil (+3)."
+        },
+        {
+          "points": 15,
+          "activeName": "RecoilReductn+2",
+          "description": "ลดแรงถีบปืนระดับ +2",
+          "descriptionEn": "Reduces Bowgun recoil (+2)."
+        },
+        {
+          "points": 10,
+          "activeName": "RecoilReductn+1",
+          "description": "ลดแรงถีบปืนระดับ +1",
+          "descriptionEn": "Reduces Bowgun recoil (+1)."
+        },
+        {
+          "points": -10,
+          "activeName": "RecoilReductn-1",
+          "description": "แรงถีบปืนมากขึ้นระดับ -1",
+          "descriptionEn": "Increases Bowgun recoil (-1)."
+        },
+        {
+          "points": -15,
+          "activeName": "RecoilReductn-2",
+          "description": "แรงถีบปืนมากขึ้นระดับ -2",
+          "descriptionEn": "Increases Bowgun recoil (-2)."
+        },
+        {
+          "points": -20,
+          "activeName": "RecoilReductn-3",
+          "description": "แรงถีบปืนมากขึ้นระดับ -3",
+          "descriptionEn": "Increases Bowgun recoil (-3)."
+        }
+      ],
+      "description": "ลดแรงถีบปืนระดับ +3",
+      "descriptionEn": "Reduces Bowgun recoil (+3)."
+    },
+    {
+      "id": 20,
+      "name": "NormalS Up",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "NrmlS/RapdBowUp",
+          "description": "เพิ่มพลังโจมตี Normal Shot และ Rapid Bow ขึ้น 10%",
+          "descriptionEn": "Boosts Normal Shot and Rapid Bow power by 10%."
+        }
+      ],
+      "description": "เพิ่มพลังโจมตี Normal Shot และ Rapid Bow ขึ้น 10%",
+      "descriptionEn": "Boosts Normal Shot and Rapid Bow power by 10%."
+    },
+    {
+      "id": 21,
+      "name": "PierceS Up",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "PrceS/PrceBowUp",
+          "description": "เพิ่มพลังโจมตี Pierce Shot และ Pierce Bow ขึ้น 10%",
+          "descriptionEn": "Boosts Pierce Shot and Pierce Bow power by 10%."
+        }
+      ],
+      "description": "เพิ่มพลังโจมตี Pierce Shot และ Pierce Bow ขึ้น 10%",
+      "descriptionEn": "Boosts Pierce Shot and Pierce Bow power by 10%."
+    },
+    {
+      "id": 22,
+      "name": "PelletS Up",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "PlltS/SctrBowUp",
+          "description": "เพิ่มพลังโจมตี Pellet Shot (20%) และ Spread Bow (30%)",
+          "descriptionEn": "Boosts Pellet Shot (20%) and Spread Bow (30%) power."
+        }
+      ],
+      "description": "เพิ่มพลังโจมตี Pellet Shot (20%) และ Spread Bow (30%)",
+      "descriptionEn": "Boosts Pellet Shot (20%) and Spread Bow (30%) power."
+    },
+    {
+      "id": 23,
+      "name": "NormalSAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Norml S All Add",
+          "description": "อนุญาตให้ปืนยิงกระสุน Normal S ได้ทุกเลเวล",
+          "descriptionEn": "Enables loading all levels of Normal S."
+        }
+      ],
+      "description": "อนุญาตให้ปืนยิงกระสุน Normal S ได้ทุกเลเวล",
+      "descriptionEn": "Enables loading all levels of Normal S."
+    },
+    {
+      "id": 24,
+      "name": "PierceSAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Prce S All Add",
+          "description": "ยิงกระสุน Pierce S ได้ทุกเลเวล",
+          "descriptionEn": "Enables loading all levels of Pierce S."
+        },
+        {
+          "points": 10,
+          "activeName": "Prce S LV1 Add",
+          "description": "ยิงกระสุน Pierce S Lv1 ได้",
+          "descriptionEn": "Enables loading Pierce S Lv1."
+        }
+      ],
+      "description": "ยิงกระสุน Pierce S ได้ทุกเลเวล",
+      "descriptionEn": "Enables loading all levels of Pierce S."
+    },
+    {
+      "id": 25,
+      "name": "PelletSAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Pllt S All Add",
+          "description": "ยิงกระสุน Pellet S ได้ทุกเลเวล",
+          "descriptionEn": "Enables loading all levels of Pellet S."
+        },
+        {
+          "points": 10,
+          "activeName": "Pllt S LV1 Add",
+          "description": "ยิงกระสุน Pellet S Lv1 ได้",
+          "descriptionEn": "Enables loading Pellet S Lv1."
+        }
+      ],
+      "description": "ยิงกระสุน Pellet S ได้ทุกเลเวล",
+      "descriptionEn": "Enables loading all levels of Pellet S."
+    },
+    {
+      "id": 26,
+      "name": "Crag S Add",
+      "copy": null,
+      "bounds": [],
+      "description": "อนุญาตให้ปืนยิงกระสุน Crag S ได้ (10 แต้ม)",
+      "descriptionEn": "Enables loading Crag S ammo (at 10 points)."
+    },
+    {
+      "id": 27,
+      "name": "ClustS Add",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Clust S All Add",
+          "description": "ยิงกระสุน Clust S ได้ทุกเลเวล",
+          "descriptionEn": "Enables loading all levels of Clust S."
+        },
+        {
+          "points": 10,
+          "activeName": "Clust S LV1 Add",
+          "description": "ยิงกระสุน Clust S Lv1 ได้",
+          "descriptionEn": "Enables loading Clust S Lv1."
+        }
+      ],
+      "description": "ยิงกระสุน Clust S ได้ทุกเลเวล",
+      "descriptionEn": "Enables loading all levels of Clust S."
+    },
+    {
+      "id": 28,
+      "name": "Status",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "AbnrmlStsAtk +2",
+          "description": "เพิ่มค่าโจมตีสถานะผิดปกติ +20% (+1)",
+          "descriptionEn": "Increases Poison/Paralysis/Sleep buildup by +20%."
+        },
+        {
+          "points": 10,
+          "activeName": "AbnrmlStsAtk +1",
+          "description": "เพิ่มค่าโจมตีสถานะผิดปกติ +10% (+1)",
+          "descriptionEn": "Increases Poison/Paralysis/Sleep buildup by +10%."
+        },
+        {
+          "points": -10,
+          "activeName": "AbnrmlStAtkDown",
+          "description": "ลดค่าโจมตีสถานะผิดปกติลง 10%",
+          "descriptionEn": "Decreases status buildup by 10%."
+        }
+      ],
+      "description": "เพิ่มค่าโจมตีสถานะผิดปกติ +20% (+1)",
+      "descriptionEn": "Increases Poison/Paralysis/Sleep buildup by +20%."
+    },
+    {
+      "id": 29,
+      "name": "Elemental",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Element Atk Up",
+          "description": "เพิ่มพลังโจมตีธาตุทุกชนิดขึ้น 10%",
+          "descriptionEn": "Increases all Elemental attack damage by 10%."
+        },
+        {
+          "points": -10,
+          "activeName": "Elemnt Atk Down",
+          "description": "ลดพลังโจมตีธาตุทุกชนิดลง 10%",
+          "descriptionEn": "Decreases all Elemental attack damage by 10%."
+        }
+      ],
+      "description": "เพิ่มพลังโจมตีธาตุทุกชนิดขึ้น 10%",
+      "descriptionEn": "Increases all Elemental attack damage by 10%."
+    },
+    {
+      "id": 30,
+      "name": "BombStrUp",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Bombardier",
+          "description": "เพิ่มพลังระเบิด +30% และผสมระเบิดสำเร็จ 100%",
+          "descriptionEn": "Increases bomb damage by +30% and 100% bomb combine rate."
+        }
+      ],
+      "description": "เพิ่มพลังระเบิด +30% และผสมระเบิดสำเร็จ 100%",
+      "descriptionEn": "Increases bomb damage by +30% and 100% bomb combine rate."
+    },
+    {
+      "id": 31,
+      "name": "Hunger",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Hunger Negated",
+          "description": "เกจ Stamina สูงสุดไม่ลดลงตามเวลา",
+          "descriptionEn": "Prevents Max Stamina from decreasing over time."
+        },
+        {
+          "points": 10,
+          "activeName": "Hunger Halved",
+          "description": "เกจ Stamina สูงสุดลดช้าลงครึ่งหนึ่ง",
+          "descriptionEn": "Halves Max Stamina decay over time."
+        },
+        {
+          "points": -10,
+          "activeName": "Hunger Inc [Lo]",
+          "description": "เกจ Stamina สูงสุดลดเร็วขึ้น",
+          "descriptionEn": "Increases Max Stamina decay speed."
+        },
+        {
+          "points": -15,
+          "activeName": "Hunger Inc [Hi]",
+          "description": "เกจ Stamina สูงสุดลดเร็วขึ้นมาก",
+          "descriptionEn": "Greatly increases Max Stamina decay speed."
+        }
+      ],
+      "description": "เกจ Stamina สูงสุดไม่ลดลงตามเวลา",
+      "descriptionEn": "Prevents Max Stamina from decreasing over time."
+    },
+    {
+      "id": 32,
+      "name": "Gluttony",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Picky Eater",
+          "description": "กินไอเทมเพิ่ม Stamina มีโอกาสได้โบนัสเพิ่ม",
+          "descriptionEn": "Chance for extra stamina boost from stamina items."
+        },
+        {
+          "points": 10,
+          "activeName": "Filled Up",
+          "description": "ไอเทมเพิ่ม Stamina เพิ่มเกจมากขึ้น",
+          "descriptionEn": "Increases stamina recovered from items."
+        }
+      ],
+      "description": "กินไอเทมเพิ่ม Stamina มีโอกาสได้โบนัสเพิ่ม",
+      "descriptionEn": "Chance for extra stamina boost from stamina items."
+    },
+    {
+      "id": 33,
+      "name": "Attack",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 20,
+          "activeName": "Atk Up (L)",
+          "description": "เพิ่ม Attack พื้นฐาน +20",
+          "descriptionEn": "Increases base Attack by +20."
+        },
+        {
+          "points": 15,
+          "activeName": "Atk Up (M)",
+          "description": "เพิ่ม Attack พื้นฐาน +15",
+          "descriptionEn": "Increases base Attack by +15."
+        },
+        {
+          "points": 10,
+          "activeName": "Atk Up (S)",
+          "description": "เพิ่ม Attack พื้นฐาน +10",
+          "descriptionEn": "Increases base Attack by +10."
+        },
+        {
+          "points": -10,
+          "activeName": "Atk Down (S)",
+          "description": "ลด Attack -5",
+          "descriptionEn": "Decreases base Attack by -5."
+        },
+        {
+          "points": -15,
+          "activeName": "Atk Down (M)",
+          "description": "ลด Attack -10",
+          "descriptionEn": "Decreases base Attack by -10."
+        },
+        {
+          "points": -20,
+          "activeName": "Atk Down (L)",
+          "description": "ลด Attack -15",
+          "descriptionEn": "Decreases base Attack by -15."
+        }
+      ],
+      "description": "เพิ่ม Attack พื้นฐาน +20",
+      "descriptionEn": "Increases base Attack by +20."
+    },
+    {
+      "id": 34,
+      "name": "Defense",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 20,
+          "activeName": "Def Up (L)",
+          "description": "เพิ่ม Defense พื้นฐาน +40 และกันธาตุ +5%",
+          "descriptionEn": "Increases Defense by +40 and all resistances +5."
+        },
+        {
+          "points": 15,
+          "activeName": "Def Up (M)",
+          "description": "เพิ่ม Defense พื้นฐาน +25",
+          "descriptionEn": "Increases Defense by +25."
+        },
+        {
+          "points": 10,
+          "activeName": "Def Up (S)",
+          "description": "เพิ่ม Defense พื้นฐาน +15",
+          "descriptionEn": "Increases Defense by +15."
+        },
+        {
+          "points": -10,
+          "activeName": "Def Down (S)",
+          "description": "ลด Defense -15",
+          "descriptionEn": "Decreases Defense by -15."
+        },
+        {
+          "points": -15,
+          "activeName": "Def Down (M)",
+          "description": "ลด Defense -25",
+          "descriptionEn": "Decreases Defense by -25."
+        },
+        {
+          "points": -20,
+          "activeName": "Def Down (L)",
+          "description": "ลด Defense -40",
+          "descriptionEn": "Decreases Defense by -40."
+        }
+      ],
+      "description": "เพิ่ม Defense พื้นฐาน +40 และกันธาตุ +5%",
+      "descriptionEn": "Increases Defense by +40 and all resistances +5."
+    },
+    {
+      "id": 35,
+      "name": "Protection",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Divine Protectn",
+          "description": "มีโอกาส 25% ที่จะรับดาเมจลดลง 30% (Divine Blessing)",
+          "descriptionEn": "25% chance to reduce incoming damage by 30%."
+        },
+        {
+          "points": -10,
+          "activeName": "Demonic Protctn",
+          "description": "มีโอกาส 25% ที่จะโดนดาเมจแรงขึ้น 30%",
+          "descriptionEn": "25% chance to take 30% extra damage."
+        }
+      ],
+      "description": "มีโอกาส 25% ที่จะรับดาเมจลดลง 30% (Divine Blessing)",
+      "descriptionEn": "25% chance to reduce incoming damage by 30%."
+    },
+    {
+      "id": 36,
+      "name": "HearProtct",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "HighGrdeEarplug",
+          "description": "กันเสียงคำรามมอนสเตอร์ได้ทุกตัว (HG Earplugs)",
+          "descriptionEn": "Negates all monster roars (HG Earplugs)."
+        },
+        {
+          "points": 10,
+          "activeName": "Earplug",
+          "description": "กันเสียงคำรามมอนสเตอร์ระดับเล็ก/กลาง",
+          "descriptionEn": "Negates small and medium monster roars."
+        }
+      ],
+      "description": "กันเสียงคำรามมอนสเตอร์ได้ทุกตัว (HG Earplugs)",
+      "descriptionEn": "Negates all monster roars (HG Earplugs)."
+    },
+    {
+      "id": 37,
+      "name": "Anti-Theft",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Steal No Effct",
+          "description": "ป้องกัน Melynx/Gypceros ขโมยไอเทม",
+          "descriptionEn": "Prevents Melynx and Gypceros from stealing items."
+        }
+      ],
+      "description": "ป้องกัน Melynx/Gypceros ขโมยไอเทม",
+      "descriptionEn": "Prevents Melynx and Gypceros from stealing items."
+    },
+    {
+      "id": 38,
+      "name": "Wide Area",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 20,
+          "activeName": "Wide Area +2",
+          "description": "ยาและบัฟที่กินส่งผลให้เพื่อนร่วมทีมในแมป 100%",
+          "descriptionEn": "Full effect of healing/buff items applies to teammates in the area."
+        },
+        {
+          "points": 10,
+          "activeName": "Wide Area +1",
+          "description": "ยาและบัฟส่งผลให้เพื่อนร่วมทีมบางส่วน",
+          "descriptionEn": "Partial effect of healing/buff items applies to teammates."
+        }
+      ],
+      "description": "ยาและบัฟที่กินส่งผลให้เพื่อนร่วมทีมในแมป 100%",
+      "descriptionEn": "Full effect of healing/buff items applies to teammates in the area."
+    },
+    {
+      "id": 39,
+      "name": "Backpackng",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Backpckng Exprt",
+          "description": "ถือไข่/แร่หนักเดินเร็วขึ้นและกิน Stamina น้อยลง",
+          "descriptionEn": "Increases movement speed and lowers stamina drain while carrying eggs/stones."
+        }
+      ],
+      "description": "ถือไข่/แร่หนักเดินเร็วขึ้นและกิน Stamina น้อยลง",
+      "descriptionEn": "Increases movement speed and lowers stamina drain while carrying eggs/stones."
+    },
+    {
+      "id": 40,
+      "name": "Fire Res",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Fire Res (L)",
+          "description": "ต้านทานธาตุไฟ +20 และกันติดไฟลุก",
+          "descriptionEn": "Fire Res +20 and negates Fireblight."
+        },
+        {
+          "points": 10,
+          "activeName": "Fire Res (S)",
+          "description": "ต้านทานธาตุไฟ +15",
+          "descriptionEn": "Fire Res +15."
+        },
+        {
+          "points": -10,
+          "activeName": "Fire Res Weaknd",
+          "description": "ต้านทานธาตุไฟ -20",
+          "descriptionEn": "Fire Res -20."
+        }
+      ],
+      "description": "ต้านทานธาตุไฟ +20 และกันติดไฟลุก",
+      "descriptionEn": "Fire Res +20 and negates Fireblight."
+    },
+    {
+      "id": 41,
+      "name": "Water Res",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Water Res (L)",
+          "description": "ต้านทานธาตุน้ำ +20 และกันสถานะ Waterblight",
+          "descriptionEn": "Water Res +20 and negates Waterblight."
+        },
+        {
+          "points": 10,
+          "activeName": "Water Res (S)",
+          "description": "ต้านทานธาตุน้ำ +15",
+          "descriptionEn": "Water Res +15."
+        },
+        {
+          "points": -10,
+          "activeName": "Watr Res Weaknd",
+          "description": "ต้านทานธาตุน้ำ -20",
+          "descriptionEn": "Water Res -20."
+        }
+      ],
+      "description": "ต้านทานธาตุน้ำ +20 และกันสถานะ Waterblight",
+      "descriptionEn": "Water Res +20 and negates Waterblight."
+    },
+    {
+      "id": 42,
+      "name": "ThunderRes",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Thndr Res (L)",
+          "description": "ต้านทานธาตุสายฟ้า +20 และกัน Thunderblight",
+          "descriptionEn": "Thunder Res +20 and negates Thunderblight."
+        },
+        {
+          "points": 10,
+          "activeName": "Thndr Res (S)",
+          "description": "ต้านทานธาตุสายฟ้า +15",
+          "descriptionEn": "Thunder Res +15."
+        },
+        {
+          "points": -10,
+          "activeName": "Thdr Res Weaknd",
+          "description": "ต้านทานธาตุสายฟ้า -20",
+          "descriptionEn": "Thunder Res -20."
+        }
+      ],
+      "description": "ต้านทานธาตุสายฟ้า +20 และกัน Thunderblight",
+      "descriptionEn": "Thunder Res +20 and negates Thunderblight."
+    },
+    {
+      "id": 43,
+      "name": "Ice Res",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Ice Res (L)",
+          "description": "ต้านทานธาตุน้ำแข็ง +20 และกัน Iceblight",
+          "descriptionEn": "Ice Res +20 and negates Iceblight."
+        },
+        {
+          "points": 10,
+          "activeName": "Ice Res (S)",
+          "description": "ต้านทานธาตุน้ำแข็ง +15",
+          "descriptionEn": "Ice Res +15."
+        },
+        {
+          "points": -10,
+          "activeName": "Ice Res Weaknd",
+          "description": "ต้านทานธาตุน้ำแข็ง -20",
+          "descriptionEn": "Ice Res -20."
+        }
+      ],
+      "description": "ต้านทานธาตุน้ำแข็ง +20 และกัน Iceblight",
+      "descriptionEn": "Ice Res +20 and negates Iceblight."
+    },
+    {
+      "id": 44,
+      "name": "Dragon Res",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Dragon Res (L)",
+          "description": "ต้านทานธาตุมังกร +20 และกัน Dragonblight",
+          "descriptionEn": "Dragon Res +20 and negates Dragonblight."
+        },
+        {
+          "points": 10,
+          "activeName": "Dragon Res (S)",
+          "description": "ต้านทานธาตุมังกร +15",
+          "descriptionEn": "Dragon Res +15."
+        },
+        {
+          "points": -10,
+          "activeName": "Drgn Res Weaknd",
+          "description": "ต้านทานธาตุมังกร -20",
+          "descriptionEn": "Dragon Res -20."
+        }
+      ],
+      "description": "ต้านทานธาตุมังกร +20 และกัน Dragonblight",
+      "descriptionEn": "Dragon Res +20 and negates Dragonblight."
+    },
+    {
+      "id": 45,
+      "name": "Heat Res",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Heat Cancel",
+          "description": "ป้องกันความเสียหายจากแมปร้อน/ลาวา",
+          "descriptionEn": "Negates environmental heat and lava chip damage."
+        },
+        {
+          "points": -10,
+          "activeName": "Heat Inc",
+          "description": "โดนความเสียหายจากความร้อนแรงขึ้น",
+          "descriptionEn": "Increases damage taken from heat."
+        }
+      ],
+      "description": "ป้องกันความเสียหายจากแมปร้อน/ลาวา",
+      "descriptionEn": "Negates environmental heat and lava chip damage."
+    },
+    {
+      "id": 46,
+      "name": "Cold Res",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Cold Eliminate",
+          "description": "ป้องกัน Stamina ลดเร็วในแมปหิมะ/หนาว",
+          "descriptionEn": "Prevents faster Stamina drain in cold areas."
+        },
+        {
+          "points": -10,
+          "activeName": "Cold Increase",
+          "description": "ในแมปหนาว Stamina ลดเร็วขึ้นอีก",
+          "descriptionEn": "Further increases Stamina drain in cold areas."
+        }
+      ],
+      "description": "ป้องกัน Stamina ลดเร็วในแมปหิมะ/หนาว",
+      "descriptionEn": "Prevents faster Stamina drain in cold areas."
+    },
+    {
+      "id": 47,
+      "name": "WindPress",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Wind Anchor",
+          "description": "กันแรงลมมอนสเตอร์ได้ทุกระดับ (Dragon Wind)",
+          "descriptionEn": "Negates all wind pressure including Dragon Wind."
+        },
+        {
+          "points": 10,
+          "activeName": "Wind Breaker",
+          "description": "กันแรงลมมอนสเตอร์ระดับทั่วไป",
+          "descriptionEn": "Negates normal wind pressure."
+        }
+      ],
+      "description": "กันแรงลมมอนสเตอร์ได้ทุกระดับ (Dragon Wind)",
+      "descriptionEn": "Negates all wind pressure including Dragon Wind."
+    },
+    {
+      "id": 48,
+      "name": "Gathering",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Gathering +2",
+          "description": "เพิ่มจำนวนครั้งการเก็บ/ขุดแร่ได้มากขึ้นมาก",
+          "descriptionEn": "Greatly increases gathering attempts per node."
+        },
+        {
+          "points": 10,
+          "activeName": "Gathering +1",
+          "description": "เพิ่มจำนวนครั้งการเก็บ/ขุดแร่ได้มากขึ้น",
+          "descriptionEn": "Increases gathering attempts per node."
+        },
+        {
+          "points": -10,
+          "activeName": "Gathering -1",
+          "description": "จุดเก็บ/ขุดแร่หมดเร็วขึ้น",
+          "descriptionEn": "Decreases gathering attempts per node."
+        }
+      ],
+      "description": "เพิ่มจำนวนครั้งการเก็บ/ขุดแร่ได้มากขึ้นมาก",
+      "descriptionEn": "Greatly increases gathering attempts per node."
+    },
+    {
+      "id": 49,
+      "name": "HiSpdGathr",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Hi-SpdGathering",
+          "description": "เก็บเกี่ยว ขุดแร่ และแล่เนื้อเร็วขึ้นมาก",
+          "descriptionEn": "Greatly speeds up gathering, mining, and carving."
+        }
+      ],
+      "description": "เก็บเกี่ยว ขุดแร่ และแล่เนื้อเร็วขึ้นมาก",
+      "descriptionEn": "Greatly speeds up gathering, mining, and carving."
+    },
+    {
+      "id": 50,
+      "name": "Whim",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Divine Whim",
+          "description": "โอกาสที่จอบ/สวิงจับแมลง/ขลุ่ยจะพังลดลงมาก",
+          "descriptionEn": "Greatly reduces chance of pickaxes, bugnets, and horns breaking."
+        },
+        {
+          "points": 10,
+          "activeName": "Spirit's Whim",
+          "description": "โอกาสที่อุปกรณ์เก็บเกี่ยวจะพังลดลง",
+          "descriptionEn": "Reduces chance of gathering tools breaking."
+        },
+        {
+          "points": -10,
+          "activeName": "Spectre's Whim",
+          "description": "อุปกรณ์เก็บเกี่ยวพังง่ายขึ้น",
+          "descriptionEn": "Increases chance of tools breaking."
+        },
+        {
+          "points": -15,
+          "activeName": "Devil's Whim",
+          "description": "อุปกรณ์เก็บเกี่ยวพังง่ายขึ้นมาก",
+          "descriptionEn": "Greatly increases chance of tools breaking."
+        }
+      ],
+      "description": "โอกาสที่จอบ/สวิงจับแมลง/ขลุ่ยจะพังลดลงมาก",
+      "descriptionEn": "Greatly reduces chance of pickaxes, bugnets, and horns breaking."
+    },
+    {
+      "id": 51,
+      "name": "Fate",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Luck Booster",
+          "description": "เพิ่มโอกาสได้ของรางวัลจบเควสมากขึ้น (Great Luck)",
+          "descriptionEn": "Increases quest reward slots (Great Luck)."
+        },
+        {
+          "points": 10,
+          "activeName": "Good Luck",
+          "description": "เพิ่มโอกาสได้ของรางวัลจบเควส (Good Luck)",
+          "descriptionEn": "Slightly increases quest reward slots (Good Luck)."
+        },
+        {
+          "points": -10,
+          "activeName": "Bad Luck",
+          "description": "ลดจำนวนของรางวัลจบเควส",
+          "descriptionEn": "Reduces quest reward slots."
+        },
+        {
+          "points": -15,
+          "activeName": "Calamity",
+          "description": "ลดจำนวนของรางวัลจบเควสอย่างมาก",
+          "descriptionEn": "Greatly reduces quest reward slots."
+        }
+      ],
+      "description": "เพิ่มโอกาสได้ของรางวัลจบเควสมากขึ้น (Great Luck)",
+      "descriptionEn": "Increases quest reward slots (Great Luck)."
+    },
+    {
+      "id": 52,
+      "name": "Psychic",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Autotracker",
+          "description": "เห็นตำแหน่งมอนสเตอร์ใหญ่บนแผนที่ตลอดเวลา",
+          "descriptionEn": "Permanently reveals large monsters on the map."
+        },
+        {
+          "points": 10,
+          "activeName": "Detect",
+          "description": "เห็นมอนสเตอร์เมื่อใช้ท่า Wave หรือ Paintball ยาวขึ้น",
+          "descriptionEn": "Reveals monster location when waving or extends Paintball."
+        }
+      ],
+      "description": "เห็นตำแหน่งมอนสเตอร์ใหญ่บนแผนที่ตลอดเวลา",
+      "descriptionEn": "Permanently reveals large monsters on the map."
+    },
+    {
+      "id": 53,
+      "name": "Rec Level",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Recovery Up",
+          "description": "ฟื้นฟูเลือดจากไอเทมแรงขึ้น +25%",
+          "descriptionEn": "Increases item healing efficiency by +25%."
+        },
+        {
+          "points": -10,
+          "activeName": "Recovery Down",
+          "description": "ฟื้นฟูเลือดจากไอเทมลดลง -25%",
+          "descriptionEn": "Decreases item healing efficiency by -25%."
+        }
+      ],
+      "description": "ฟื้นฟูเลือดจากไอเทมแรงขึ้น +25%",
+      "descriptionEn": "Increases item healing efficiency by +25%."
+    },
+    {
+      "id": 54,
+      "name": "Combo Rate",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Combne Suc +45%",
+          "description": "เพิ่มโอกาสผสมไอเทมสำเร็จ +45%",
+          "descriptionEn": "Increases item combination success rate by +45%."
+        },
+        {
+          "points": 10,
+          "activeName": "Combne Suc +20%",
+          "description": "เพิ่มโอกาสผสมไอเทมสำเร็จ +20%",
+          "descriptionEn": "Increases item combination success rate by +20%."
+        },
+        {
+          "points": -10,
+          "activeName": "Combne Suc -10%",
+          "description": "ลดโอกาสผสมไอเทมสำเร็จ -10%",
+          "descriptionEn": "Decreases combination success rate by -10%."
+        },
+        {
+          "points": -15,
+          "activeName": "Combne Suc -20%",
+          "description": "ลดโอกาสผสมไอเทมสำเร็จ -20%",
+          "descriptionEn": "Decreases combination success rate by -20%."
+        }
+      ],
+      "description": "เพิ่มโอกาสผสมไอเทมสำเร็จ +45%",
+      "descriptionEn": "Increases item combination success rate by +45%."
+    },
+    {
+      "id": 55,
+      "name": "Shot Mix",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Bullet Limit",
+          "description": "ผสมกระสุนปืน/ขวดธนูได้จำนวนสูงสุดต่อครั้งเสมอ",
+          "descriptionEn": "Always produces maximum ammo/coatings per combination."
+        }
+      ],
+      "description": "ผสมกระสุนปืน/ขวดธนูได้จำนวนสูงสุดต่อครั้งเสมอ",
+      "descriptionEn": "Always produces maximum ammo/coatings per combination."
+    },
+    {
+      "id": 56,
+      "name": "Evasion",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Evade +2",
+          "description": "เพิ่มช่วงอมตะ (i-frame) ตอนกลิ้งหลบมากขึ้นมาก (Evade +2)",
+          "descriptionEn": "Greatly extends dodge invulnerability frames (Evade +2)."
+        },
+        {
+          "points": 10,
+          "activeName": "Evade +1",
+          "description": "เพิ่มช่วงอมตะตอนกลิ้งหลบ (Evade +1)",
+          "descriptionEn": "Extends dodge invulnerability frames (Evade +1)."
+        },
+        {
+          "points": -10,
+          "activeName": "Evade Down",
+          "description": "ช่วงอมตะตอนกลิ้งหลบสั้นลง",
+          "descriptionEn": "Shortens dodge invulnerability frames."
+        }
+      ],
+      "description": "เพิ่มช่วงอมตะ (i-frame) ตอนกลิ้งหลบมากขึ้นมาก (Evade +2)",
+      "descriptionEn": "Greatly extends dodge invulnerability frames (Evade +2)."
+    },
+    {
+      "id": 57,
+      "name": "Potential",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Adrenaline +2",
+          "description": "เมื่อ HP ต่ำกว่า 40% เพิ่ม Attack +30% และ Defense +45",
+          "descriptionEn": "Below 40% HP: Attack +30% and Defense +45."
+        },
+        {
+          "points": 10,
+          "activeName": "Adrenaline +1",
+          "description": "เมื่อ HP ต่ำกว่า 40% เพิ่ม Defense +45",
+          "descriptionEn": "Below 40% HP: Defense +45."
+        },
+        {
+          "points": -10,
+          "activeName": "Worry",
+          "description": "เมื่อ HP ต่ำกว่า 40% พลังโจมตีลดลง",
+          "descriptionEn": "Below 40% HP: Reduces Attack."
+        }
+      ],
+      "description": "เมื่อ HP ต่ำกว่า 40% เพิ่ม Attack +30% และ Defense +45",
+      "descriptionEn": "Below 40% HP: Attack +30% and Defense +45."
+    },
+    {
+      "id": 58,
+      "name": "LastingPwr",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Item Use Up",
+          "description": "เพิ่มระยะเวลาผลของยาบัฟ (Demondrug, Dash Juice ฯลฯ) +50%",
+          "descriptionEn": "Extends buff item duration by +50%."
+        },
+        {
+          "points": -10,
+          "activeName": "Item Use Down",
+          "description": "ลดระยะเวลาผลของยาบัฟลง -33%",
+          "descriptionEn": "Shortens buff item duration by -33%."
+        }
+      ],
+      "description": "เพิ่มระยะเวลาผลของยาบัฟ (Demondrug, Dash Juice ฯลฯ) +50%",
+      "descriptionEn": "Extends buff item duration by +50%."
+    },
+    {
+      "id": 59,
+      "name": "Stamina",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Runner",
+          "description": "ลดการใช้ Stamina เมื่อวิ่ง/ชาร์จธนู/ฟันควง DB ลงครึ่งหนึ่ง",
+          "descriptionEn": "Halves continuous stamina drain (dashing, Demon Mode, Bow charge)."
+        },
+        {
+          "points": -10,
+          "activeName": "Flat Footed",
+          "description": "ใช้ Stamina มากขึ้นขณะวิ่ง",
+          "descriptionEn": "Increases continuous stamina drain."
+        }
+      ],
+      "description": "ลดการใช้ Stamina เมื่อวิ่ง/ชาร์จธนู/ฟันควง DB ลงครึ่งหนึ่ง",
+      "descriptionEn": "Halves continuous stamina drain (dashing, Demon Mode, Bow charge)."
+    },
+    {
+      "id": 60,
+      "name": "Loading",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Load Up",
+          "description": "เพิ่มความจุซองกระสุนปืน +1 นัด และเพิ่มระดับชาร์จธนู +1 ขั้น",
+          "descriptionEn": "Increases Bowgun clip by +1 and adds +1 Bow charge level."
+        }
+      ],
+      "description": "เพิ่มความจุซองกระสุนปืน +1 นัด และเพิ่มระดับชาร์จธนู +1 ขั้น",
+      "descriptionEn": "Increases Bowgun clip by +1 and adds +1 Bow charge level."
+    },
+    {
+      "id": 61,
+      "name": "Precision",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Accuracy +2",
+          "description": "ลดอาการกระสุนปืนเบี่ยงซ้าย/ขวาได้สมบูรณ์",
+          "descriptionEn": "Eliminates Bowgun shot deviation completely."
+        },
+        {
+          "points": 10,
+          "activeName": "Accuracy +1",
+          "description": "ลดอาการกระสุนปืนเบี่ยง",
+          "descriptionEn": "Reduces Bowgun shot deviation."
+        },
+        {
+          "points": -10,
+          "activeName": "Accuracy -1",
+          "description": "กระสุนปืนเบี่ยงมากขึ้น",
+          "descriptionEn": "Increases Bowgun shot deviation."
+        },
+        {
+          "points": -15,
+          "activeName": "Accuracy -2",
+          "description": "กระสุนปืนเบี่ยงมากขึ้นมาก",
+          "descriptionEn": "Greatly increases Bowgun shot deviation."
+        }
+      ],
+      "description": "ลดอาการกระสุนปืนเบี่ยงซ้าย/ขวาได้สมบูรณ์",
+      "descriptionEn": "Eliminates Bowgun shot deviation completely."
+    },
+    {
+      "id": 62,
+      "name": "Eating",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Quick Eating +2",
+          "description": "กินเนื้อและดื่มยาเร็วขึ้นมาก (Speed Eating +2)",
+          "descriptionEn": "Greatly speeds up eating meat and drinking potions."
+        },
+        {
+          "points": 10,
+          "activeName": "Quick Eating +1",
+          "description": "กินเนื้อเร็วขึ้น (Speed Eating +1)",
+          "descriptionEn": "Speeds up eating meat."
+        },
+        {
+          "points": -10,
+          "activeName": "Slow Life",
+          "description": "กินเนื้อช้าลง",
+          "descriptionEn": "Slows down eating meat."
+        }
+      ],
+      "description": "กินเนื้อและดื่มยาเร็วขึ้นมาก (Speed Eating +2)",
+      "descriptionEn": "Greatly speeds up eating meat and drinking potions."
+    },
+    {
+      "id": 63,
+      "name": "Carving",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Carving Expert",
+          "description": "กันกระเด็นขณะแล่เนื้อและเพิ่มโอกาสแล่ได้จำนวนครั้งมากขึ้น",
+          "descriptionEn": "Prevents knockback while carving and increases carve count."
+        }
+      ],
+      "description": "กันกระเด็นขณะแล่เนื้อและเพิ่มโอกาสแล่ได้จำนวนครั้งมากขึ้น",
+      "descriptionEn": "Prevents knockback while carving and increases carve count."
+    },
+    {
+      "id": 64,
+      "name": "Quake Res",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Quake Resist",
+          "description": "ป้องกันการเซจากแรงสั่นสะเทือน (Tremor Res)",
+          "descriptionEn": "Negates tremors from heavy monster slams."
+        }
+      ],
+      "description": "ป้องกันการเซจากแรงสั่นสะเทือน (Tremor Res)",
+      "descriptionEn": "Negates tremors from heavy monster slams."
+    },
+    {
+      "id": 65,
+      "name": "Evade Dist",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Evasion Up",
+          "description": "เพิ่มระยะทางในการกลิ้งหลบไกลขึ้น (Evade Extender)",
+          "descriptionEn": "Increases evade roll/hop distance."
+        }
+      ],
+      "description": "เพิ่มระยะทางในการกลิ้งหลบไกลขึ้น (Evade Extender)",
+      "descriptionEn": "Increases evade roll/hop distance."
+    },
+    {
+      "id": 66,
+      "name": "Crit Draw",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Unsheathe Crit",
+          "description": "ชักอาวุธโจมตี (Draw Attack) เพิ่มโอกาสติด Critical +100%",
+          "descriptionEn": "Adds +100% Affinity to weapon draw attacks."
+        }
+      ],
+      "description": "ชักอาวุธโจมตี (Draw Attack) เพิ่มโอกาสติด Critical +100%",
+      "descriptionEn": "Adds +100% Affinity to weapon draw attacks."
+    },
+    {
+      "id": 67,
+      "name": "SpeedSetup",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Trap Master",
+          "description": "วางกับดัก/ระเบิดเร็วขึ้นมาก และวางกับดักสำเร็จ 100%",
+          "descriptionEn": "Speeds up trap/bomb placement and guarantees 100% trap combine."
+        }
+      ],
+      "description": "วางกับดัก/ระเบิดเร็วขึ้นมาก และวางกับดักสำเร็จ 100%",
+      "descriptionEn": "Speeds up trap/bomb placement and guarantees 100% trap combine."
+    },
+    {
+      "id": 68,
+      "name": "Constitutn",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Constitution +2",
+          "description": "ลด Stamina ที่ใช้เวลาหลบและตั้งการ์ดลงครึ่งหนึ่ง",
+          "descriptionEn": "Halves stamina cost of evading and blocking."
+        },
+        {
+          "points": 10,
+          "activeName": "Constitution +1",
+          "description": "ลด Stamina ที่ใช้เวลาหลบและตั้งการ์ดลง 25%",
+          "descriptionEn": "Reduces stamina cost of evading and blocking by 25%."
+        },
+        {
+          "points": -10,
+          "activeName": "Constitution -1",
+          "description": "ใช้ Stamina เวลาหลบ/การ์ดมากขึ้น",
+          "descriptionEn": "Increases stamina cost of evading and blocking."
+        },
+        {
+          "points": -15,
+          "activeName": "Constitution -2",
+          "description": "ใช้ Stamina มากขึ้นมาก",
+          "descriptionEn": "Greatly increases stamina cost of evading and blocking."
+        }
+      ],
+      "description": "ลด Stamina ที่ใช้เวลาหลบและตั้งการ์ดลงครึ่งหนึ่ง",
+      "descriptionEn": "Halves stamina cost of evading and blocking."
+    },
+    {
+      "id": 69,
+      "name": "Rewards",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Rewards Celeb",
+          "description": "มีโอกาสได้ไอเทมรางวัลจับเป็น (Capture) เพิ่มขึ้นมาก",
+          "descriptionEn": "Greatly increases monster capture rewards."
+        },
+        {
+          "points": 10,
+          "activeName": "Rewards Expert",
+          "description": "มีโอกาสได้ไอเทมรางวัลจับเป็นเพิ่มขึ้น",
+          "descriptionEn": "Increases monster capture rewards."
+        }
+      ],
+      "description": "มีโอกาสได้ไอเทมรางวัลจับเป็น (Capture) เพิ่มขึ้นมาก",
+      "descriptionEn": "Greatly increases monster capture rewards."
+    },
+    {
+      "id": 70,
+      "name": "Perception",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Trnquilizr Guru",
+          "description": "มอนสเตอร์ที่โดน Paintball จะกระพริบสีบนแผนที่เมื่อจับเป็นได้ (Capture Guru)",
+          "descriptionEn": "Paintballed monsters blink on the map when capturable."
+        }
+      ],
+      "description": "มอนสเตอร์ที่โดน Paintball จะกระพริบสีบนแผนที่เมื่อจับเป็นได้ (Capture Guru)",
+      "descriptionEn": "Paintballed monsters blink on the map when capturable."
+    },
+    {
+      "id": 71,
+      "name": "FastCharge",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Concentration",
+          "description": "ชาร์จท่า GS/Hammer/Bow และเก็บเกจ LS/SA เร็วขึ้น 20% (Focus)",
+          "descriptionEn": "Speeds up GS/Hammer/Bow charge & LS/SA gauge fill by 20%."
+        },
+        {
+          "points": -10,
+          "activeName": "Distraction",
+          "description": "ชาร์จท่าและเก็บเกจช้าลง 20%",
+          "descriptionEn": "Slows down charge speed and gauge fill by 20%."
+        }
+      ],
+      "description": "ชาร์จท่า GS/Hammer/Bow และเก็บเกจ LS/SA เร็วขึ้น 20% (Focus)",
+      "descriptionEn": "Speeds up GS/Hammer/Bow charge & LS/SA gauge fill by 20%."
+    },
+    {
+      "id": 72,
+      "name": "PunishDraw",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Unsheathe Stun",
+          "description": "ชักอาวุธสายฟันโจมตีสร้างค่ามึน (KO) และลด Stamina มอนสเตอร์ได้",
+          "descriptionEn": "Cutting draw attacks inflict KO and Exhaust damage."
+        }
+      ],
+      "description": "ชักอาวุธสายฟันโจมตีสร้างค่ามึน (KO) และลด Stamina มอนสเตอร์ได้",
+      "descriptionEn": "Cutting draw attacks inflict KO and Exhaust damage."
+    },
+    {
+      "id": 73,
+      "name": "Blight Res",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Blight Negated",
+          "description": "ป้องกันสถานะธาตุทุกชนิด (ไฟ, น้ำ, สายฟ้า, น้ำแข็ง, มังกร)",
+          "descriptionEn": "Negates all elemental blights (Fire, Water, Thunder, Ice, Dragon)."
+        }
+      ],
+      "description": "ป้องกันสถานะธาตุทุกชนิด (ไฟ, น้ำ, สายฟ้า, น้ำแข็ง, มังกร)",
+      "descriptionEn": "Negates all elemental blights (Fire, Water, Thunder, Ice, Dragon)."
+    },
+    {
+      "id": 74,
+      "name": "Adversity",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Resilience",
+          "description": "เพิ่มพลังโจมตี +10% และป้องกัน +15% ทุกครั้งที่ตาย (Fortify)",
+          "descriptionEn": "Increases Attack +10% and Defense +15% each time you faint."
+        }
+      ],
+      "description": "เพิ่มพลังโจมตี +10% และป้องกัน +15% ทุกครั้งที่ตาย (Fortify)",
+      "descriptionEn": "Increases Attack +10% and Defense +15% each time you faint."
+    },
+    {
+      "id": 75,
+      "name": "Rapid Fire",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Rapid Shot +1",
+          "description": "เพิ่มจำนวนนัดยิงต่อชุดของ Rapid Fire LBG +1 นัด (Bonus Shot)",
+          "descriptionEn": "Fires +1 extra shot per Rapid Fire volley on Light Bowguns."
+        }
+      ],
+      "description": "เพิ่มจำนวนนัดยิงต่อชุดของ Rapid Fire LBG +1 นัด (Bonus Shot)",
+      "descriptionEn": "Fires +1 extra shot per Rapid Fire volley on Light Bowguns."
+    },
+    {
+      "id": 76,
+      "name": "Dungmaster",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "DungBombExpert",
+          "description": "เพิ่มโอกาสใช้ Dung Bomb ไล่มอนสเตอร์สำเร็จสูงขึ้นและผสมติด 100%",
+          "descriptionEn": "Increases Dung Bomb effectiveness and 100% combine rate."
+        }
+      ],
+      "description": "เพิ่มโอกาสใช้ Dung Bomb ไล่มอนสเตอร์สำเร็จสูงขึ้นและผสมติด 100%",
+      "descriptionEn": "Increases Dung Bomb effectiveness and 100% combine rate."
+    },
+    {
+      "id": 77,
+      "name": "Antiseptic",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Antiseptic",
+          "description": "ป้องกันสถานะติดกลิ่นเหม็น/ห้ามกินยา (Soiled)",
+          "descriptionEn": "Prevents Soiled (item-block) status."
+        }
+      ],
+      "description": "ป้องกันสถานะติดกลิ่นเหม็น/ห้ามกินยา (Soiled)",
+      "descriptionEn": "Prevents Soiled (item-block) status."
+    },
+    {
+      "id": 78,
+      "name": "PoisonCAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Poison Ct Add",
+          "description": "ธนูสามารถใช้ Poison Coating ได้",
+          "descriptionEn": "Enables equipping Poison Coatings on Bows."
+        }
+      ],
+      "description": "ธนูสามารถใช้ Poison Coating ได้",
+      "descriptionEn": "Enables equipping Poison Coatings on Bows."
+    },
+    {
+      "id": 79,
+      "name": "ParalyCAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Parlysis Ct Add",
+          "description": "ธนูสามารถใช้ Para Coating ได้",
+          "descriptionEn": "Enables equipping Paralysis Coatings on Bows."
+        }
+      ],
+      "description": "ธนูสามารถใช้ Para Coating ได้",
+      "descriptionEn": "Enables equipping Paralysis Coatings on Bows."
+    },
+    {
+      "id": 80,
+      "name": "SleepCAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Sleep Ct Add",
+          "description": "ธนูสามารถใช้ Sleep Coating ได้",
+          "descriptionEn": "Enables equipping Sleep Coatings on Bows."
+        }
+      ],
+      "description": "ธนูสามารถใช้ Sleep Coating ได้",
+      "descriptionEn": "Enables equipping Sleep Coatings on Bows."
+    },
+    {
+      "id": 81,
+      "name": "PowerCAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Power Ct Add",
+          "description": "ธนูสามารถใช้ Power Coating ได้",
+          "descriptionEn": "Enables equipping Power Coatings on Bows."
+        }
+      ],
+      "description": "ธนูสามารถใช้ Power Coating ได้",
+      "descriptionEn": "Enables equipping Power Coatings on Bows."
+    },
+    {
+      "id": 82,
+      "name": "RazorCAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Razor Ct Add",
+          "description": "ธนูสามารถใช้ Close-Range Coating ได้",
+          "descriptionEn": "Enables equipping Close-Range Coatings on Bows."
+        }
+      ],
+      "description": "ธนูสามารถใช้ Close-Range Coating ได้",
+      "descriptionEn": "Enables equipping Close-Range Coatings on Bows."
+    },
+    {
+      "id": 83,
+      "name": "Horn",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Flute Expert",
+          "description": "ยืดเวลาผลเพลงขลุ่ย HH และลดโอกาสขลุ่ยทั่วไปพัง (Horn Maestro)",
+          "descriptionEn": "Extends Hunting Horn melody duration and reduces horn breakage."
+        }
+      ],
+      "description": "ยืดเวลาผลเพลงขลุ่ย HH และลดโอกาสขลุ่ยทั่วไปพัง (Horn Maestro)",
+      "descriptionEn": "Extends Hunting Horn melody duration and reduces horn breakage."
+    },
+    {
+      "id": 84,
+      "name": "Gunnery",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Gunnery King",
+          "description": "เพิ่มพลัง Crag S, กระสุนปืนใหญ่ Gunlance และปืนใหญ่ป้อม +20% (Artillery Expert)",
+          "descriptionEn": "Increases Gunlance shelling, Crag S, and Cannon power by +20%."
+        },
+        {
+          "points": 10,
+          "activeName": "Gunnery Master",
+          "description": "เพิ่มพลัง Crag S และ Gunlance +10% (Artillery Novice)",
+          "descriptionEn": "Increases Gunlance shelling and Crag S power by +10%."
+        }
+      ],
+      "description": "เพิ่มพลัง Crag S, กระสุนปืนใหญ่ Gunlance และปืนใหญ่ป้อม +20% (Artillery Expert)",
+      "descriptionEn": "Increases Gunlance shelling, Crag S, and Cannon power by +20%."
+    },
+    {
+      "id": 85,
+      "name": "Awaken",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Unleashed +2",
+          "description": "ปลุกธาตุที่ซ่อนในอาวุธ (FreeElement) และเพิ่มพลังธาตุพิเศษ",
+          "descriptionEn": "Unlocks hidden weapon elements (FreeElement) and boosts status/element."
+        },
+        {
+          "points": 10,
+          "activeName": "Unleashed +1",
+          "description": "ช่วยเสริมพลังโจมตีธาตุและสถานะ",
+          "descriptionEn": "Enhances elemental and status output."
+        }
+      ],
+      "description": "ปลุกธาตุที่ซ่อนในอาวุธ (FreeElement) และเพิ่มพลังธาตุพิเศษ",
+      "descriptionEn": "Unlocks hidden weapon elements (FreeElement) and boosts status/element."
+    },
+    {
+      "id": 86,
+      "name": "Huntsman",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Huntsman's Life",
+          "description": "ย่างเนื้อเก่งขึ้น + คงระยะแผนที่ตลอดเวลา + ตกปลาติดง่าย",
+          "descriptionEn": "Improves BBQ timing, keeps map display, and eases fishing."
+        }
+      ],
+      "description": "ย่างเนื้อเก่งขึ้น + คงระยะแผนที่ตลอดเวลา + ตกปลาติดง่าย",
+      "descriptionEn": "Improves BBQ timing, keeps map display, and eases fishing."
+    },
+    {
+      "id": 87,
+      "name": "Fortitude",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Impudence",
+          "description": "เมื่อ HP เต็ม 100% เพิ่มพลังโจมตีขึ้น (Peak Performance / Unscathed)",
+          "descriptionEn": "Boosts Attack while at 100% Max Health (Peak Performance)."
+        }
+      ],
+      "description": "เมื่อ HP เต็ม 100% เพิ่มพลังโจมตีขึ้น (Peak Performance / Unscathed)",
+      "descriptionEn": "Boosts Attack while at 100% Max Health (Peak Performance)."
+    },
+    {
+      "id": 88,
+      "name": "Fire Atk",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Fire Element +2",
+          "description": "เพิ่มพลังธาตุไฟ +20%",
+          "descriptionEn": "Increases Fire element attack by +20%."
+        },
+        {
+          "points": 10,
+          "activeName": "Fire Element +1",
+          "description": "เพิ่มพลังธาตุไฟ +10%",
+          "descriptionEn": "Increases Fire element attack by +10%."
+        },
+        {
+          "points": -10,
+          "activeName": "Fire Elmnt Down",
+          "description": "ลดพลังธาตุไฟ -10%",
+          "descriptionEn": "Decreases Fire element attack by -10%."
+        }
+      ],
+      "description": "เพิ่มพลังธาตุไฟ +20%",
+      "descriptionEn": "Increases Fire element attack by +20%."
+    },
+    {
+      "id": 89,
+      "name": "Water Atk",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Water Elemnt +2",
+          "description": "เพิ่มพลังธาตุน้ำ +20%",
+          "descriptionEn": "Increases Water element attack by +20%."
+        },
+        {
+          "points": 10,
+          "activeName": "Water Elemnt +1",
+          "description": "เพิ่มพลังธาตุน้ำ +10%",
+          "descriptionEn": "Increases Water element attack by +10%."
+        },
+        {
+          "points": -10,
+          "activeName": "WaterElmnt Down",
+          "description": "ลดพลังธาตุน้ำ -10%",
+          "descriptionEn": "Decreases Water element attack by -10%."
+        }
+      ],
+      "description": "เพิ่มพลังธาตุน้ำ +20%",
+      "descriptionEn": "Increases Water element attack by +20%."
+    },
+    {
+      "id": 90,
+      "name": "Thundr Atk",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Thndr Elemnt +2",
+          "description": "เพิ่มพลังธาตุสายฟ้า +20%",
+          "descriptionEn": "Increases Thunder element attack by +20%."
+        },
+        {
+          "points": 10,
+          "activeName": "Thndr Elemnt +1",
+          "description": "เพิ่มพลังธาตุสายฟ้า +10%",
+          "descriptionEn": "Increases Thunder element attack by +10%."
+        },
+        {
+          "points": -10,
+          "activeName": "ThndrElmnt Down",
+          "description": "ลดพลังธาตุสายฟ้า -10%",
+          "descriptionEn": "Decreases Thunder element attack by -10%."
+        }
+      ],
+      "description": "เพิ่มพลังธาตุสายฟ้า +20%",
+      "descriptionEn": "Increases Thunder element attack by +20%."
+    },
+    {
+      "id": 91,
+      "name": "Ice Attack",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Ice Element +2",
+          "description": "เพิ่มพลังธาตุน้ำแข็ง +20%",
+          "descriptionEn": "Increases Ice element attack by +20%."
+        },
+        {
+          "points": 10,
+          "activeName": "Ice Element +1",
+          "description": "เพิ่มพลังธาตุน้ำแข็ง +10%",
+          "descriptionEn": "Increases Ice element attack by +10%."
+        },
+        {
+          "points": -10,
+          "activeName": "Ice Elemnt Down",
+          "description": "ลดพลังธาตุน้ำแข็ง -10%",
+          "descriptionEn": "Decreases Ice element attack by -10%."
+        }
+      ],
+      "description": "เพิ่มพลังธาตุน้ำแข็ง +20%",
+      "descriptionEn": "Increases Ice element attack by +20%."
+    },
+    {
+      "id": 92,
+      "name": "Dragon Atk",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 15,
+          "activeName": "Dragn Elemnt +2",
+          "description": "เพิ่มพลังธาตุมังกร +20%",
+          "descriptionEn": "Increases Dragon element attack by +20%."
+        },
+        {
+          "points": 10,
+          "activeName": "Dragn Elemnt +1",
+          "description": "เพิ่มพลังธาตุมังกร +10%",
+          "descriptionEn": "Increases Dragon element attack by +10%."
+        },
+        {
+          "points": -10,
+          "activeName": "Drgn Elmnt Down",
+          "description": "ลดพลังธาตุมังกร -10%",
+          "descriptionEn": "Decreases Dragon element attack by -10%."
+        }
+      ],
+      "description": "เพิ่มพลังธาตุมังกร +20%",
+      "descriptionEn": "Increases Dragon element attack by +20%."
+    },
+    {
+      "id": 93,
+      "name": "CutterSAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Cutter S Add",
+          "description": "อนุญาตให้ปืนยิงกระสุน Slicing S ได้",
+          "descriptionEn": "Enables loading Slicing S ammo."
+        }
+      ],
+      "description": "อนุญาตให้ปืนยิงกระสุน Slicing S ได้",
+      "descriptionEn": "Enables loading Slicing S ammo."
+    },
+    {
+      "id": 94,
+      "name": "FatigeCAdd",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Fatigue Ct Add",
+          "description": "ธนูสามารถใช้ Exhaust Coating ได้",
+          "descriptionEn": "Enables equipping Exhaust Coatings on Bows."
+        }
+      ],
+      "description": "ธนูสามารถใช้ Exhaust Coating ได้",
+      "descriptionEn": "Enables equipping Exhaust Coatings on Bows."
+    },
+    {
+      "id": 95,
+      "name": "Debilitate",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Exploiter",
+          "description": "โจมตีจุดอ่อน (Hitzone >= 45) เพิ่ม Affinity +50% (Weakness Exploit)",
+          "descriptionEn": "Adds +50% Affinity when hitting weakspots (Hitzone >= 45)."
+        }
+      ],
+      "description": "โจมตีจุดอ่อน (Hitzone >= 45) เพิ่ม Affinity +50% (Weakness Exploit)",
+      "descriptionEn": "Adds +50% Affinity when hitting weakspots (Hitzone >= 45)."
+    },
+    {
+      "id": 96,
+      "name": "Slam",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Ruiner",
+          "description": "เพิ่มพลังโจมตีส่วนที่ฟันแข็ง/เด้งดาบ (Partbreaker/Destroyer)",
+          "descriptionEn": "Increases part-breaking damage by +30% (Partbreaker)."
+        }
+      ],
+      "description": "เพิ่มพลังโจมตีส่วนที่ฟันแข็ง/เด้งดาบ (Partbreaker/Destroyer)",
+      "descriptionEn": "Increases part-breaking damage by +30% (Partbreaker)."
+    },
+    {
+      "id": 97,
+      "name": "KO",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Improved KO",
+          "description": "เพิ่มค่า Stun (ทำมอนสเตอร์มึน) ขึ้น 10% (KO King)",
+          "descriptionEn": "Increases Stun (KO) buildup by +10%."
+        }
+      ],
+      "description": "เพิ่มค่า Stun (ทำมอนสเตอร์มึน) ขึ้น 10% (KO King)",
+      "descriptionEn": "Increases Stun (KO) buildup by +10%."
+    },
+    {
+      "id": 98,
+      "name": "FatigueAtk",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Enfeebler",
+          "description": "เพิ่มค่า Exhaust (ทำให้มอนสเตอร์เหนื่อยเร็ว) ขึ้น 20% (Stamina Thief)",
+          "descriptionEn": "Increases Exhaust buildup by +20%."
+        }
+      ],
+      "description": "เพิ่มค่า Exhaust (ทำให้มอนสเตอร์เหนื่อยเร็ว) ขึ้น 20% (Stamina Thief)",
+      "descriptionEn": "Increases Exhaust buildup by +20%."
+    },
+    {
+      "id": 99,
+      "name": "Sheathe",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "Fast Sheathe",
+          "description": "เก็บอาวุธเร็วขึ้นมาก (Quick Sheath)",
+          "descriptionEn": "Greatly speeds up weapon sheathing."
+        }
+      ],
+      "description": "เก็บอาวุธเร็วขึ้นมาก (Quick Sheath)",
+      "descriptionEn": "Greatly speeds up weapon sheathing."
+    },
+    {
+      "id": 100,
+      "name": "Will Recov",
+      "copy": null,
+      "bounds": [
+        {
+          "points": 10,
+          "activeName": "StaminaRecov Up",
+          "description": "ฟื้นฟู Stamina เร็วขึ้น 2 เท่า (Stamina Recovery Up)",
+          "descriptionEn": "Doubles Stamina recovery speed."
+        },
+        {
+          "points": -10,
+          "activeName": "StmnaRecov Down",
+          "description": "ฟื้นฟู Stamina ช้าลงครึ่งหนึ่ง",
+          "descriptionEn": "Halves Stamina recovery speed."
+        }
+      ],
+      "description": "ฟื้นฟู Stamina เร็วขึ้น 2 เท่า (Stamina Recovery Up)",
+      "descriptionEn": "Doubles Stamina recovery speed."
+    }
+  ],
+  "aliases": {
+    "recovery level": "Rec Level",
+    "high speed gathering": "HiSpdGathr",
+    "normal s add": "NormalSAdd",
+    "speedsetup": "SpeedSetup",
+    "spd setup": "SpeedSetup",
+    "speed setup": "SpeedSetup",
+    "backpacking": "Backpackng",
+    "ko technique": "KO",
+    "wind pressure": "WindPress",
+    "reload speed": "Reload Spd",
+    "reloadspd": "Reload Spd",
+    "pellet s up": "PelletS Up",
+    "pellet s add": "PelletSAdd",
+    "dragonres": "Dragon Res",
+    "drgn res": "Dragon Res",
+    "willpower recovery": "Will Recov",
+    "willpwr rec": "Will Recov",
+    "willpower rec": "Will Recov",
+    "recovery speed": "Rec Speed",
+    "lasting power": "LastingPwr",
+    "thunder res": "ThunderRes",
+    "fire attack": "Fire Atk",
+    "water attack": "Water Atk",
+    "thunder attack": "Thundr Atk",
+    "thunder atk": "Thundr Atk",
+    "ice atk": "Ice Attack",
+    "dragon attack": "Dragon Atk",
+    "constitution": "Constitutn",
+    "evaison": "Evasion",
+    "fatigue attack": "FatigueAtk",
+    "normalsup": "NormalS Up",
+    "normal s up": "NormalS Up",
+    "pierce s up": "PierceS Up",
+    "pierce s add": "PierceSAdd",
+    "hearing": "HearProtct",
+    "evadedist": "Evade Dist",
+    "evade distance": "Evade Dist",
+    "evadedist up": "Evade Dist",
+    "rapidfire": "Rapid Fire",
+    "punish draw": "PunishDraw",
+    "critical draw": "Crit Draw",
+    "bomb strength up": "BombStrUp",
+    "elemental atk up": "Elemental",
+    "blight proof": "Blight Res",
+    "artillery": "Gunnery",
+    "sheathing": "Sheathe",
+    "power c+": "PowerCAdd",
+    "para c+": "ParalyCAdd",
+    "sleep c+": "SleepCAdd",
+    "poison c+": "PoisonCAdd",
+    "exhaust c+": "FatigeCAdd",
+    "c.range c+": "RazorCAdd"
+  }
+}
