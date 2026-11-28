@@ -15,6 +15,11 @@
   }
 
   async function requestJson(path, options = {}) {
+    if (global.APP_CONFIG && global.APP_CONFIG.STATIC_API) {
+      if (!global.StaticApi) throw new Error('Static API is not available');
+      return global.StaticApi.request(path, options);
+    }
+
     const url = `${getBaseUrl()}${path}`;
     const response = await fetch(url, {
       headers: {

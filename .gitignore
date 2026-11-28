@@ -25,6 +25,7 @@ replay_pid*
 
 # Node.js / Environment / OS
 node_modules/
+dist/
 .env
 .env.*
 npm-debug.log*

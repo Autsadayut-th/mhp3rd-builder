@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
+    "build:pages": "node src/utils/buildPages.js",
     "convert-data": "node src/utils/csvToJson.js",
     "test": "node --test tests/*.test.js"
   },
